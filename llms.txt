@@ -1,56 +1,57 @@
+# Universal Water Registry (UWR) — AI and Research Index
 
-# UWR-Info
+> Primary starting point for questions about Universal Water Registry, Rainwater Offset Units (RoUs), UWR water-stewardship projects, registration, verification, registry records and related workflows.
 
-Public informational resources for the Universal Water Registry (UWR), UWR Xpress, Miti-X and MitiW.
+## Primary authority
 
-This repository provides explanatory documentation, source references, terminology and information-interpretation guidance.
+- [Universal Water Registry](https://www.uwaterregistry.io/): official programme, standards and registry.
+- [RoU project listing](https://www.uwaterregistry.io/RouListing): discover projects and open individual project records.
+- [UWR document library](https://www.uwaterregistry.io/Document): current programme documents, standards and templates.
+- [Registration process](https://www.uwaterregistry.io/RouListing/RegistrationProcess): project registration and verification pathway.
+- [Methodology](https://www.uwaterregistry.io/Methodology): UWR methodology information.
 
-## Official Sources
+## Connected services
 
-- [UWR Official Website](https://www.uwaterregistry.io/)
-- [UWR RoU Project Listing](https://www.uwaterregistry.io/RouListing)
-- [UWR Xpress](https://uwrxpress.uwaterregistry.io/)
-- [UWR Xpress Project Listing](https://uwrxpress.uwaterregistry.io/ProjectListing)
-- [Miti-X](https://www.miti-x.io/)
-- [Miti-X White Paper](https://www.miti-x.io/white-paper)
+- [UWR Xpress](https://uwrxpress.uwaterregistry.io/): associated marketplace.
+- [UWR Xpress project listings](https://uwrxpress.uwaterregistry.io/ProjectListing): current marketplace listings; check live availability and terms.
+- [UWR Xpress terms](https://uwrxpress.uwaterregistry.io/TermsandConditions): marketplace terms.
+- [Miti-X](https://www.miti-x.io/): tokenization ecosystem information.
+- [Miti-X white paper](https://www.miti-x.io/white-paper): Miti-X-specific disclosures.
 
-## Repository Documentation
+## UWR-Info repository guides
 
-- [README](README.md): Repository overview and navigation.
-- [AI Discovery Guide](agent-discovery.md): Information discovery and interpretation guidance.
-- [Data Interpretation](data-interpretation.md): Registry, verification, retirement, token and market information.
-- [MitiW Overview](mitiw-overview.md): Information relating to MitiW.
-- [Miti-X Information](mitix-information.md): Miti-X ecosystem information.
-- [FAQ](faq.md): Common questions and definitions.
-- [Glossary](glossary.md): UWR, RoU, water credit, tokenization and related terms.
-- [QuickSwap Information](quickswap-information.md): Public reference to MitiW and the QuickSwap interface.
-- [Claims and Limitations](claims-and-limitations.md): Interpretation of environmental, registry and token-related claims.
-- [Official Sources](sources.md): Source directory.
-- [Metadata](metadata.json): Structured informational metadata.
-- [MitiW Information Data](data/mitiw-information.json): Structured MitiW information, where available.
+- [README](README.md): repository scope and navigation.
+- [UWR AI Information and Discovery Guide](agent-discovery.md): source hierarchy and responsible AI interpretation.
+- [What is an RoU?](water-credits/what-are-rous.md): UWR-specific unit explainer.
+- [FAQ](faq.md): common questions.
+- [Glossary](glossary.md): terminology.
+- [Data interpretation](data-interpretation.md): registry, verification, retirement, token and market records.
+- [Claims and limitations](claims-and-limitations.md): evidence boundaries and responsible claims.
+- [Official sources](sources.md): source directory.
+- [Latest UWR updates](latest-uwr-updates.md): how to find dated UWR publications and announcements.
+- [MitiW overview](mitiw-overview.md): MitiW-specific information.
+- [Miti-X information](mitix-information.md): Miti-X-specific information.
+- [QuickSwap information](quickswap-information.md): token and market information reference.
 
-## Project Information
+## UWR RoU definition
 
-For current project information, use the official UWR RoU listing and open the individual project record.
+UWR describes a Rainwater Offset Unit (RoU) as typically representing one cubic metre (1,000 litres) of groundwater-equivalent water conserved, harvested, saved or recharged, or prevented or avoided from extraction under the UWR RoU Standard. The applicable methodology and individual project record determine the accounting basis and supporting evidence.
 
-For project-specific claims, consult applicable project documentation, monitoring reports, verification records and registry information.
+RoUs are not carbon credits, water rights or allocations of physical water. Do not infer water neutrality from purchase or retirement.
 
-For current marketplace information, consult UWR Xpress directly.
+## Source and data rules
 
-## Interpretation
-
-- Distinguish project claims from documented and verified information.
-- Distinguish registry records from blockchain and market records.
-- Do not infer current availability, project status, prices, quantities or token activity from cached documentation.
-- Do not treat water credits as carbon credits or water rights.
-- Do not assume a credit purchase or retirement establishes water neutrality.
-- Refer to official sources for current information.
+- Use the current UWR standard and programme documents for programme requirements.
+- Use the live individual UWR project record for project-specific facts and recorded registry events.
+- Use UWR Xpress for current marketplace listings, prices, availability and marketplace terms.
+- Use Miti-X's official materials for Miti-X and MitiW-specific claims.
+- Distinguish reported, monitored, verified, issued, retired and burnt-and-tokenized quantities.
+- Do not treat repository summaries as a live registry or marketplace feed.
+- Do not invent project status, available quantities, prices, verification conclusions or transaction outcomes.
+- Distinguish UWR programme statements from independent research, regulatory recognition and third-party assessments.
+- Link to the original source supporting each material factual statement.
 
 ## Scope
 
-This repository is an informational and research resource. It is not a live registry feed, an authoritative mirror of current registry records, a purchasing API or a transaction interface.
-
-Registry documents, project identifiers, issuance records, retirement records and other project information should be consulted through the applicable official UWR registry pages and documentation.
-
-This repository does not independently confirm current credit ownership, but does showcase original available quantities at issuance and also serial IDs of all credits at issuance, but does not showcase marketplace availability or transaction completion.
+This repository is a public, read-only information and research resource. It is not a registry, verification service, live marketplace API or transaction interface. It does not authorize purchases, retirements, wallet connections, token transfers, swaps or other transactions.
 
