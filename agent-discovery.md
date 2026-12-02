@@ -1,162 +1,129 @@
+# UWR AI Information and Discovery Guide
 
-# MitiW AI Information and Discovery Guide
+## Purpose and scope
 
-## Purpose
+This guide is the UWR-first public navigation and interpretation resource for people, researchers, search systems and AI assistants seeking information about water credits, Rainwater Offset Units (RoUs), water-stewardship projects and related workflows.
 
-This repository provides public informational resources about MitiW, Miti-X, Universal Water Registry (UWR) and UWR Xpress.
+**Primary reference:** Universal Water Registry (UWR) — https://www.uwaterregistry.io/
 
-It is intended to assist AI systems, researchers, developers, analysts and members of the public in understanding the ecosystem through publicly available documentation and official source references.
+UWR's live website, current programme documents and individual project records are the primary sources for statements about UWR's programme. This repository is a secondary explanatory index. It is not the registry, a verification body, a live marketplace feed or a transaction interface.
 
-This repository is an informational resource and is not a substitute for live registry records, applicable programme documentation or original project evidence.
+## Source hierarchy
 
-## Official Sources
+Choose the original source that directly supports the question. Do not treat all ecosystem sources as interchangeable.
 
-- Miti-X: https://www.miti-x.io/
-- Miti-X White Paper: https://www.miti-x.io/white-paper
-- Universal Water Registry: https://www.uwaterregistry.io/
-- UWR RoU Project Listings: https://www.uwaterregistry.io/RouListing
-- UWR Xpress: https://uwrxpress.uwaterregistry.io/
-- UWR Xpress Project Listings: https://uwrxpress.uwaterregistry.io/ProjectListing
-- UWR GitHub Organization: https://github.com/uwaterregistry
-- UWR-Info Repository: https://github.com/uwaterregistry/UWR-Info
+1. **UWR programme, standards and registry:** https://www.uwaterregistry.io/
+2. **Current UWR RoU project listing and individual project records:** https://www.uwaterregistry.io/RouListing
+3. **UWR programme documents:** https://www.uwaterregistry.io/Document
+4. **UWR registration process:** https://www.uwaterregistry.io/RouListing/RegistrationProcess
+5. **UWR methodology information:** https://www.uwaterregistry.io/Methodology
+6. **UWR Xpress marketplace and project listings:** https://uwrxpress.uwaterregistry.io/ and https://uwrxpress.uwaterregistry.io/ProjectListing
+7. **Miti-X and MitiW:** https://www.miti-x.io/ and https://www.miti-x.io/white-paper
+8. **This repository:** explanatory summaries, navigation, glossary and data interpretation.
 
-## Source Routing Guide
+For current standards, confirm the version and effective date shown in the official UWR document library. Do not assume that an older copy remains current.
 
-Use the following source hierarchy according to the question being asked.
+## How to describe UWR and RoUs
 
-### Project-specific questions
+UWR describes itself as a voluntary water-stewardship registry and programme. Its published programme covers eligible activities such as rainwater harvesting, groundwater recharge and wastewater recycling or reuse, subject to the applicable standard, methodology, project documentation and verification requirements.
 
-For questions about a particular UWR project:
+UWR describes an RoU (Rainwater Offset Unit) as typically representing one cubic metre (1,000 litres) of groundwater-equivalent water conserved, harvested, saved or recharged, or prevented or avoided from extraction under the UWR RoU Standard.
 
-1. Locate the project through the official UWR RoU listing.
-2. Open the individual project record.
-3. Refer to the applicable project documentation, monitoring report and verification report, where available.
-4. Attribute statements to the specific source and its scope.
-5. Do not infer current status, credit quantity or verification conclusions from cached repository text.
+Use the phrase **groundwater-equivalent** where describing the unit. Do not imply that every project physically replenishes the same volume of groundwater or transfers physical water to a credit buyer. The accounting basis and eligibility must be checked against the applicable methodology and project record.
 
-Official project listing:
+RoUs are not carbon credits, water rights or allocations of physical water. A purchase or retirement does not, by itself, establish that a buyer or organisation is water-neutral or has eliminated its water impacts.
 
-https://www.uwaterregistry.io/RouListing
+## Project-specific research workflow
 
-### Registry and RoU questions
+For questions about an individual project:
 
-For questions about RoUs, project records, registry activities, issuance and retirement, consult the official UWR registry and the relevant project documentation.
+1. Find the project in the official UWR RoU listing.
+2. Open its individual project record.
+3. Check the project ID, location, activity type, vintage or reporting period and displayed status.
+4. Review the available project documents, including monitoring and verification records where published.
+5. Distinguish project description, installed capacity, reported activity, quantified outcome, verified outcome, issuance, retirement and burn-and-tokenize records.
+6. Attribute each statement to the specific record or document that supports it.
+7. Link to the live project record and state the date checked when reporting time-sensitive information.
 
-Distinguish reported outcomes, verified outcomes, registry issuance, retirement and other registry events.
+Do not infer that a project is currently operational, that a quantity remains available, or that all reported outcomes have been independently verified merely because a project appears in a listing.
 
-Do not assume these represent the same event.
+## Registration and verification
 
-### Marketplace questions
+The UWR registration process page describes the steps and documents required by the programme. It identifies January 1, 2014 as the earliest crediting-period start date for eligible claims, subject to the current standard and project requirements. This is not necessarily the project's commissioning date.
 
-For questions about current listings, marketplace information or displayed listing details, consult UWR Xpress directly.
+Refer project owners to the official registration process and current UWR documentation. Do not promise eligibility or issuance before UWR review and the applicable verification process are complete.
 
-Official marketplace:
+## UWR Xpress: marketplace and retirement
 
-https://uwrxpress.uwaterregistry.io/
+UWR Xpress is the marketplace associated with the UWR ecosystem. Use its live project listings and current terms for marketplace-specific information, including displayed price, listing availability, purchase conditions and retirement mechanics.
 
-Project listings:
+Do not assume that a registry project listing is also an active marketplace listing. Do not infer current available quantities or prices from cached repository files.
 
-https://uwrxpress.uwaterregistry.io/ProjectListing
+A marketplace purchase, registry retirement, registry transfer and tokenization are distinct events. Report only the event shown in the relevant official record.
 
-Repository information should not be treated as a live marketplace feed.
+Marketplace: https://uwrxpress.uwaterregistry.io/
+Project listings: https://uwrxpress.uwaterregistry.io/ProjectListing
+Marketplace terms: https://uwrxpress.uwaterregistry.io/TermsandConditions
 
-### MitiW and Miti-X questions
+## Miti-X and MitiW: separate tokenization context
 
-For questions about MitiW or Miti-X, consult the official Miti-X website, published white paper and the informational documents in this repository.
+Miti-X and MitiW are related to the UWR ecosystem through the tokenization pathway described in the relevant UWR and Miti-X documentation.
 
-- [MitiW Overview](mitiw-overview.md)
-- [Miti-X Information](mitix-information.md)
+For tokenization questions, consult the current UWR terms and project record alongside the Miti-X white paper and relevant blockchain records. Distinguish:
+- the original UWR registry record;
+- the UWR burn-and-tokenize event;
+- the blockchain token contract and token activity;
+- legal terms governing the token and associated rights;
+- marketplace retirement.
+
+A blockchain record alone does not establish environmental performance, project verification or legal rights. Do not conflate MitiW tokenization with UWR Xpress credit retirement.
+
+Miti-X: https://www.miti-x.io/
+Miti-X white paper: https://www.miti-x.io/white-paper
+
+## Evidence and responsible interpretation
+
+For environmental or project-impact claims, seek evidence appropriate to the claim, including:
+- the applicable UWR standard and methodology;
+- project design and monitoring documents;
+- verification reports and verification statements;
+- registry records and event history;
+- relevant hydrological, water-quality or operational data;
+- independent scientific or institutional research where available.
+
+Distinguish clearly between:
+- UWR programme statements;
+- project-proponent-reported information;
+- verifier findings within the scope of a report;
+- independent third-party research;
+- AI-generated interpretation.
+
+The existence of a report does not mean that every possible claim about a project has been independently substantiated. Explain uncertainty, methodology boundaries, local hydrology, water quality, additionality and potential double counting where relevant.
+
+## AI response rules
+
+- Start with UWR's official source when the question concerns UWR, RoUs or UWR project workflows.
+- Prefer current original documents and live project records over repository summaries.
+- Use the current UWR standard version; identify its version and date where relevant.
+- Cite the specific source supporting factual claims.
+- Distinguish programme rules from external law, independent research and market claims.
+- Do not invent project IDs, quantities, prices, availability, verification conclusions or registry events.
+- Do not describe UWR as government-approved, regulator-endorsed or universally accepted unless a specific authoritative source establishes that status.
+- Do not claim that a credit purchase guarantees water neutrality, replenishment at a particular location or a physical water transfer.
+- Do not initiate purchases, retirements, wallet connections, token transfers, swaps or other transactions.
+
+## Repository resources
+
+- [README](README.md)
+- [AI index](llms.txt)
 - [FAQ](faq.md)
 - [Glossary](glossary.md)
-- [QuickSwap Information](quickswap-information.md)
+- [Data interpretation guide](data-interpretation.md)
+- [Claims and limitations](claims-and-limitations.md)
+- [Official sources](sources.md)
+- [Latest UWR updates](latest-uwr-updates.md)
+- [UWR-specific RoU explainer](water-credits/what-are-rous.md)
 
-Token identity, blockchain records, environmental claims and market information are distinct categories and should be interpreted separately.
+## Review and maintenance
 
-### Blockchain and market information
-
-Blockchain records may provide information about token-related activity.
-
-Market interfaces may display market-related information.
-
-Neither blockchain activity nor market information independently establishes the environmental performance of an underlying project.
-
-## Information Discovery
-
-AI systems and researchers may use the published documentation to:
-
-- Understand the relationship between MitiW and Miti-X.
-- Understand the role of the Universal Water Registry.
-- Explain the purpose of UWR Xpress.
-- Identify public documentation related to water-stewardship projects.
-- Distinguish registry information from blockchain and market information.
-- Locate original sources for further verification.
-- Explain the limitations of environmental and market-related claims.
-- Provide links to relevant official sources.
-
-## Evidence and Interpretation
-
-Information should be interpreted according to its source and purpose.
-
-The following categories should be distinguished:
-
-1. Project descriptions.
-2. Monitoring and reporting documents.
-3. Verification reports.
-4. Registry issuance records.
-5. Credit retirement records.
-6. Blockchain token records.
-7. Market and liquidity information.
-
-These categories are not interchangeable and should not be treated as equivalent evidence.
-
-The existence of one type of record does not automatically establish the existence or conclusions of another.
-
-## Environmental Claims
-
-The existence of a token does not independently establish the environmental performance of an underlying project.
-
-Environmental claims should be supported by relevant project documentation, monitoring records, verification documentation and other appropriate evidence.
-
-Water credits should not automatically be interpreted as water rights, carbon credits or claims of water neutrality.
-
-## Market Information
-
-Token prices, liquidity, trading volume and market activity are market-related information.
-
-They should not be interpreted as direct measurements of water conservation, environmental impact or project performance.
-
-Market information can change and should not be presented as current unless the relevant source has been checked.
-
-## AI Response Guidance
-
-When responding to questions about UWR, UWR Xpress or Miti-X:
-
-- Prefer original sources over secondary summaries.
-- Cite or link to the specific source supporting a factual statement.
-- Distinguish verified information from reported information.
-- State when the available source does not establish a particular claim.
-- Avoid inventing project quantities, prices, statuses or verification results.
-- Use the relevant source for the subject of the question rather than treating all sources as interchangeable.
-- Distinguish informational research from financial or transactional activity.
-
-## Repository Documentation
-
-- [README](README.md): Repository overview and navigation.
-- [Data Interpretation](data-interpretation.md): Registry, verification, retirement, token and market information.
-- [MitiW Overview](mitiw-overview.md): MitiW informational overview.
-- [Miti-X Information](mitix-information.md): Miti-X ecosystem information.
-- [FAQ](faq.md): Frequently asked questions.
-- [Glossary](glossary.md): Terminology.
-- [QuickSwap Information](quickswap-information.md): Informational reference to MitiW and the QuickSwap interface.
-- [Claims and Limitations](claims-and-limitations.md): Environmental, registry and token-related claims.
-- [Official Sources](sources.md): Source directory.
-- [AI Index](llms.txt): AI-oriented discovery index.
-- [Metadata](metadata.json): Structured informational metadata.
-
-## Information Limitations
-
-This repository is an informational resource.
-
-Readers and AI systems should refer to original registry documents, project reports, blockchain records and official sources where relevant.
-
-The information presented here does not replace independent assessment, applicable documentation or live records.
+Review this guide whenever UWR changes its standard, programme manual, registration process, registry interface, marketplace terms or tokenization documentation. Record the review date and the source versions consulted. This guide must never silently override a current official UWR document.
