@@ -10,7 +10,7 @@ main{max-width:980px;margin:auto;padding:36px 20px}header{padding:22px 0 28px;bo
 small,.eyebrow{color:var(--aqua);letter-spacing:.12em;text-transform:uppercase;font-weight:700}
 h1{font-size:clamp(36px,6vw,58px);line-height:1.04;margin:12px 0}p{color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:22px 0}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
 h2{font-size:19px;margin:0 0 10px}a{color:#77dcf4}code,pre{overflow-wrap:anywhere}
 pre{white-space:pre-wrap;background:#061522;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:300px;overflow:auto}
 button{background:var(--aqua);border:0;border-radius:9px;padding:11px 16px;font-weight:700;color:#052033;cursor:pointer;margin:4px 8px 4px 0}
@@ -25,18 +25,25 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;color:v
 <section class="grid">
 <article class="card"><h2>UWR Registry</h2><p>Registry and project discovery source.</p><a href="https://www.uwaterregistry.io/" target="_blank" rel="noreferrer">uwaterregistry.io ↗</a></article>
 <article class="card"><h2>Miti-X</h2><p>Product, MitiW and tokenization information.</p><a href="https://www.miti-x.io/" target="_blank" rel="noreferrer">miti-x.io ↗</a></article>
-<article class="card"><h2>QuickSwap</h2><p>Official exchange website. This app does not connect to trading or submit swaps.</p><a href="https://quickswap.exchange/" target="_blank" rel="noreferrer">Open QuickSwap ↗</a></article>
+<article class="card"><h2>QuickSwap</h2><p>External exchange reference only; this app does not connect to trading or submit swaps.</p><a href="https://quickswap.exchange/" target="_blank" rel="noreferrer">Open QuickSwap ↗</a></article>
 </section>
-<section class="card"><h2>MitiW token reference</h2>
-<p>Polygon contract address</p><pre id="token">0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a</pre>
-<p>Supplied pool reference (not independently verified by this prototype)</p><pre>0xe406f5FD6d6F5865FF074f1Ae3fCA681F8296617</pre>
-<button id="tokenBtn">Load token metadata</button><button id="poolBtn">Inspect configured pool data</button>
+<section class="card"><h2>MitiW / USDT pair reference</h2>
+<p>Network: Polygon · Chain ID: 137 · Route preset: MitiW → USDT</p>
+<p>MitiW contract</p><pre>0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a</pre>
+<p>Polygon USDT contract</p><pre>0xc2132D05D31c914a87C6611C10748AEb04B58e8F</pre>
+<p>QuickSwap route URL (not proof of an active pool, liquidity or executable quote)</p><a href="https://dapp.quickswap.exchange/swap?type=best&amp;from=0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a&amp;to=0xc2132D05D31c914a87C6611C10748AEb04B58e8F&amp;chainId=137" target="_blank" rel="noreferrer">View MitiW → USDT route reference ↗</a>
+<p>Pair, pool identity, liquidity and live price are not verified by this prototype.</p>
+<button id="pairBtn">Load pair reference</button><button id="poolBtn">Inspect configured market data</button>
 <pre id="out">Choose a read-only lookup above.</pre></section>
-<section class="card"><h2>Agent tools</h2><p><code>POST /mcp</code></p><ul><li><code>get_mitiw_token_reference</code></li><li><code>get_mitiw_pool_market_data</code></li></ul><p>No purchase, swap, approval, signing, minting or retirement tools are exposed.</p></section>
-<footer>Market data can be stale or incomplete. Confirm token contract, network, pair composition, liquidity and data-provider provenance independently. A token address alone does not establish a valid USDT market.</footer>
+<section class="card"><h2>MitiW token reference</h2>
+<p>Polygon token metadata reference</p><button id="tokenBtn">Load token reference</button>
+<section class="card"><h2>Agent tools</h2><p><code>POST /mcp</code></p><ul><li><code>get_mitiw_token_reference</code></li><li><code>get_mitiw_pair_reference</code></li><li><code>get_mitiw_pool_market_data</code></li></ul><p>No purchase, swap, approval, signing, minting or retirement tools are exposed.</p></section>
+<footer>Market data can be stale or incomplete. Confirm token contracts, network, pair composition, pool liquidity and data-provider provenance independently. A route URL alone does not establish a valid USDT market.</footer>
 </main>
 <script>
 const out=document.getElementById("out");
-document.getElementById("tokenBtn").onclick=async()=>{out.textContent=JSON.stringify(await (await fetch("/api/token")).json(),null,2)};
-document.getElementById("poolBtn").onclick=async()=>{out.textContent=JSON.stringify(await (await fetch("/api/market/pool")).json(),null,2)};
+async function show(path){const r=await fetch(path);out.textContent=JSON.stringify(await r.json(),null,2)}
+document.getElementById("tokenBtn").onclick=()=>show("/api/token");
+document.getElementById("pairBtn").onclick=()=>show("/api/market/pair");
+document.getElementById("poolBtn").onclick=()=>show("/api/market/pool");
 </script></body></html>
