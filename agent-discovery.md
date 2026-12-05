@@ -121,7 +121,7 @@ The existence of a token does not independently establish the environmental perf
 
 Environmental claims should be supported by relevant project documentation, monitoring records, verification documentation and other appropriate evidence.
 
-Water credits should not automatically be interpreted as water rights, carbon credits or claims of water neutrality.
+In the context of UWR, water credits should not be confused with water rights or carbon offsets, nor do they automatically grant a claim of water neutrality. Instead, they are an essential tool for water crisis mitigation. Organizations can purchase and retire UWR credits to achieve credible water neutrality when sourced within the same basin, or deploy them across broader regions to advance water stewardship, strengthen water accounting, and fund critical operations and maintenance (O&M) and CSR initiatives outside the corporate boundary for maximum impact.
 
 ## Market Information
 
