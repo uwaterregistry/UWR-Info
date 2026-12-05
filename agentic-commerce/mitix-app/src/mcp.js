@@ -1,4 +1,4 @@
-import { tokenReference, pairReference, poolMarketData } from "./market.js";
+import { tokenReference, pairReference, poolMarketData, inventorySourceReference } from "./market.js";
 
 const toolList = [
   {
@@ -9,6 +9,11 @@ const toolList = [
   {
     name: "get_mitiw_pair_reference",
     description: "Return the static MitiW/USDT Polygon pair metadata and QuickSwap route URL. Pair existence, pool identity, liquidity and price are not verified; no transaction is initiated.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false }
+  },
+  {
+    name: "get_uwrxpress_inventory_source",
+    description: "Return the official UWR Xpress public live-inventory listing URL and known displayed fields. This is a discovery reference only; it does not fetch structured stock or initiate purchases or retirement.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false }
   },
   {
@@ -34,6 +39,7 @@ export async function handleMcp(body) {
     try {
       if (name === "get_mitiw_token_reference") return ok({ content: [{ type: "text", text: JSON.stringify(tokenReference()) }] });
       if (name === "get_mitiw_pair_reference") return ok({ content: [{ type: "text", text: JSON.stringify(pairReference()) }] });
+      if (name === "get_uwrxpress_inventory_source") return ok({ content: [{ type: "text", text: JSON.stringify(inventorySourceReference()) }] });
       if (name === "get_mitiw_pool_market_data") return ok({ content: [{ type: "text", text: JSON.stringify(await poolMarketData()) }] });
       return fail(-32602, "Unknown tool.");
     } catch (error) {
