@@ -1,0 +1,38 @@
+import { tokenReference, poolMarketData } from "./market.js";
+
+const toolList = [
+  {
+    name: "get_mitiw_token_reference",
+    description: "Return the MitiW Polygon contract reference and official UWR/Miti-X links. This does not verify contract ownership or initiate a transaction.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false }
+  },
+  {
+    name: "get_mitiw_pool_market_data",
+    description: "Retrieve configured read-only pool market data. Availability and pair identity must be independently verified; no swaps or wallet actions are possible.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false }
+  }
+];
+
+export async function handleMcp(body) {
+  const id = body.id ?? null;
+  const ok = result => ({ jsonrpc: "2.0", id, result });
+  const fail = (code, message) => ({ jsonrpc: "2.0", id, error: { code, message } });
+  if (body.method === "initialize") return ok({
+    protocolVersion: "2025-03-26",
+    capabilities: { tools: {} },
+    serverInfo: { name: "mitix-agentic-commerce-readonly", version: "0.1.0" }
+  });
+  if (body.method === "ping") return ok({});
+  if (body.method === "tools/list") return ok({ tools: toolList });
+  if (body.method === "tools/call") {
+    const name = body.params?.name;
+    try {
+      if (name === "get_mitiw_token_reference") return ok({ content: [{ type: "text", text: JSON.stringify(tokenReference()) }] });
+      if (name === "get_mitiw_pool_market_data") return ok({ content: [{ type: "text", text: JSON.stringify(await poolMarketData()) }] });
+      return fail(-32602, "Unknown tool.");
+    } catch (error) {
+      return ok({ isError: true, content: [{ type: "text", text: error.message }] });
+    }
+  }
+  return fail(-32601, "Method not found.");
+}
