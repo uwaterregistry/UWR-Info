@@ -66,7 +66,7 @@ The following crosswalk is a **review framework**, not a completed finding of eq
 | Reporting and transparency | Disclosure of assumptions, limitations and results | UWR project reports, public registry records, report templates and disclosure rules |
 | Ongoing performance | Monitoring over the relevant benefit period | UWR requirements for continued operation, maintenance, rehabilitation and repeat monitoring, where applicable |
 
-Reference starting point: [GHG Protocol — Water Benefits Accounting](https://ghgprotocol.org/water-benefits-accounting). Consult the current VWBA 2.0 publication itself for the authoritative framework text and version.
+Consult the current VWBA 2.0 publication itself for the authoritative framework text and version.
 
 ## 4. How to state the alignment accurately
 
