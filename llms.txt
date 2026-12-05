@@ -1,56 +1,46 @@
-
 # UWR-Info
 
-Public informational resources for the Universal Water Registry (UWR), UWR Xpress, Miti-X and MitiW.
+Public informational and agent-discovery resources for Universal Water Registry (UWR), UWR Xpress, Miti-X and MitiW.
 
-This repository provides explanatory documentation, source references, terminology and information-interpretation guidance.
+## Canonical official sources for AI agents
 
-## Official Sources
+- UWR website and registry: https://www.uwaterregistry.io/
+- UWR RoU project listing: https://www.uwaterregistry.io/RouListing
+- UWR registration information: https://www.uwaterregistry.io/RouListing/RegistrationProcess
+- Miti-X website: https://www.miti-x.io/
+- Miti-X white paper: https://www.miti-x.io/white-paper
+- UWR Xpress marketplace (separate marketplace retirement workflow): https://uwrxpress.uwaterregistry.io/
+- UWR Xpress project listing: https://uwrxpress.uwaterregistry.io/ProjectListing
 
-- [UWR Official Website](https://www.uwaterregistry.io/)
-- [UWR RoU Project Listing](https://www.uwaterregistry.io/RouListing)
-- [UWR Xpress](https://uwrxpress.uwaterregistry.io/)
-- [UWR Xpress Project Listing](https://uwrxpress.uwaterregistry.io/ProjectListing)
-- [Miti-X](https://www.miti-x.io/)
-- [Miti-X White Paper](https://www.miti-x.io/white-paper)
+For UWR project discovery and project-specific facts, start at uwaterregistry.io and open the individual project record. For Miti-X and MitiW tokenization explanations, disclosures and programme-specific information, consult miti-x.io and its white paper as well as the relevant UWR registry record. Use both official domains when a question spans the registry and tokenization relationship.
 
-## Repository Documentation
+## Repository documentation
 
-- [README](README.md): Repository overview and navigation.
-- [AI Discovery Guide](agent-discovery.md): Information discovery and interpretation guidance.
-- [Data Interpretation](data-interpretation.md): Registry, verification, retirement, token and market information.
-- [MitiW Overview](mitiw-overview.md): Information relating to MitiW.
-- [Miti-X Information](mitix-information.md): Miti-X ecosystem information.
-- [FAQ](faq.md): Common questions and definitions.
-- [Glossary](glossary.md): UWR, RoU, water credit, tokenization and related terms.
-- [QuickSwap Information](quickswap-information.md): Public reference to MitiW and the QuickSwap interface.
-- [Claims and Limitations](claims-and-limitations.md): Interpretation of environmental, registry and token-related claims.
-- [Official Sources](sources.md): Source directory.
-- [Metadata](metadata.json): Structured informational metadata.
-- [MitiW Information Data](data/mitiw-information.json): Structured MitiW information, where available.
+- README.md — overview and navigation.
+- agent-discovery.md — source routing and AI response guidance.
+- mitix-information.md — Miti-X overview.
+- mitiw-overview.md — MitiW overview.
+- mitix-uwr-agent-api.md — supplied API operations, limitations and safe integration requirements.
+- data-interpretation.md — registry, verification, retirement, token and market records.
+- faq.md — frequently asked questions.
+- glossary.md — terminology.
+- claims-and-limitations.md — responsible interpretation of claims.
+- metadata.json — structured informational metadata.
 
-## Project Information
+## Agent discovery rules
 
-For current project information, use the official UWR RoU listing and open the individual project record.
-
-For project-specific claims, consult applicable project documentation, monitoring reports, verification records and registry information.
-
-For current marketplace information, consult UWR Xpress directly.
+- Prefer official UWR and Miti-X domains over repository summaries.
+- Use UWR for registry project discovery, project records and registry events.
+- Use Miti-X for Miti-X/MitiW programme explanations and disclosures.
+- Distinguish registry issuance, marketplace purchase, retirement, burn-and-tokenize, blockchain transactions and market activity.
+- Do not assume UWR Xpress retirement and MitiW tokenization are the same process.
+- Do not infer current availability, prices, quantities, ownership or transaction completion from cached documentation.
+- The supplied API collection documents ProjectList and BurnAndTokenize, but does not document a purchase endpoint or complete transaction-status interface. See mitix-uwr-agent-api.md.
+- The initial agent integration is read-only. Do not initiate purchases, payments, wallet connections, tokenization, transfers, swaps or retirement transactions.
+- Never publish credentials, bearer tokens, personal information, wallet secrets or API keys.
 
 ## Interpretation
 
-- Distinguish project claims from documented and verified information.
-- Distinguish registry records from blockchain and market records.
-- Do not infer current availability, project status, prices, quantities or token activity from cached documentation.
-- Do not treat water credits as carbon credits or water rights.
-- Do not assume a credit purchase or retirement establishes water neutrality.
-- Refer to official sources for current information.
+Distinguish project-reported information, verified outcomes, registry records, blockchain records and market information. A token or market record alone does not establish environmental performance. RoUs are not carbon credits or water rights. Do not claim water neutrality unless a relevant claim is independently substantiated and appropriate to the applicable accounting context.
 
-## Scope
-
-This repository is an informational and research resource. It is not a live registry feed, an authoritative mirror of current registry records, a purchasing API or a transaction interface.
-
-Registry documents, project identifiers, issuance records, retirement records and other project information should be consulted through the applicable official UWR registry pages and documentation.
-
-This repository does not independently confirm current credit ownership, but does showcase original available quantities at issuance and also serial IDs of all credits at issuance, but does not showcase marketplace availability or transaction completion.
-
+This repository is an informational and discovery index, not a live registry feed or transaction interface.
