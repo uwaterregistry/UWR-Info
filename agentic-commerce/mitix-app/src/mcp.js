@@ -1,4 +1,4 @@
-import { tokenReference, poolMarketData } from "./market.js";
+import { tokenReference, pairReference, poolMarketData } from "./market.js";
 
 const toolList = [
   {
@@ -7,8 +7,13 @@ const toolList = [
     inputSchema: { type: "object", properties: {}, additionalProperties: false }
   },
   {
+    name: "get_mitiw_pair_reference",
+    description: "Return the static MitiW/USDT Polygon pair metadata and QuickSwap route URL. Pair existence, pool identity, liquidity and price are not verified; no transaction is initiated.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false }
+  },
+  {
     name: "get_mitiw_pool_market_data",
-    description: "Retrieve configured read-only pool market data. Availability and pair identity must be independently verified; no swaps or wallet actions are possible.",
+    description: "Retrieve configured read-only pool market data with the pair reference and provenance. Availability and pair identity must be independently verified; no swaps or wallet actions are possible.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false }
   }
 ];
@@ -20,7 +25,7 @@ export async function handleMcp(body) {
   if (body.method === "initialize") return ok({
     protocolVersion: "2025-03-26",
     capabilities: { tools: {} },
-    serverInfo: { name: "mitix-agentic-commerce-readonly", version: "0.1.0" }
+    serverInfo: { name: "mitix-agentic-commerce-readonly", version: "0.2.0" }
   });
   if (body.method === "ping") return ok({});
   if (body.method === "tools/list") return ok({ tools: toolList });
@@ -28,6 +33,7 @@ export async function handleMcp(body) {
     const name = body.params?.name;
     try {
       if (name === "get_mitiw_token_reference") return ok({ content: [{ type: "text", text: JSON.stringify(tokenReference()) }] });
+      if (name === "get_mitiw_pair_reference") return ok({ content: [{ type: "text", text: JSON.stringify(pairReference()) }] });
       if (name === "get_mitiw_pool_market_data") return ok({ content: [{ type: "text", text: JSON.stringify(await poolMarketData()) }] });
       return fail(-32602, "Unknown tool.");
     } catch (error) {
