@@ -54,6 +54,10 @@ Official marketplace:
 
 https://uwrxpress.uwaterregistry.io/
 
+Marketplace FAQs:
+
+https://uwrxpress.uwaterregistry.io/FAQ
+
 Project listings:
 
 https://uwrxpress.uwaterregistry.io/ProjectListing
