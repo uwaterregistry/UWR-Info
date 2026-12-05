@@ -27,6 +27,11 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;color:v
 <article class="card"><h2>Miti-X</h2><p>Product, MitiW and tokenization information.</p><a href="https://www.miti-x.io/" target="_blank" rel="noreferrer">miti-x.io ↗</a></article>
 <article class="card"><h2>QuickSwap</h2><p>External exchange reference only; this app does not connect to trading or submit swaps.</p><a href="https://quickswap.exchange/" target="_blank" rel="noreferrer">Open QuickSwap ↗</a></article>
 </section>
+<section class="card"><h2>UWR Xpress live inventory</h2>
+<p>Use the official UWR Xpress Project Listing for current project listings, displayed prices and available RoUs. Inventory is dynamic; this app links to the source rather than presenting a stale copied snapshot.</p>
+<p><a href="https://uwrxpress.uwaterregistry.io/ProjectListing" target="_blank" rel="noreferrer">Open UWR Xpress Project Listing ↗</a></p>
+<button id="inventoryBtn">Load inventory source details</button>
+<pre id="inventoryOut">Inventory values are maintained on the UWR Xpress source page.</pre></section>
 <section class="card"><h2>MitiW / USDT pair reference</h2>
 <p>Network: Polygon · Chain ID: 137 · Route preset: MitiW → USDT</p>
 <p>MitiW contract</p><pre>0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a</pre>
@@ -45,6 +50,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;color:v
 const out=document.getElementById("out");
 async function show(path){const r=await fetch(path);out.textContent=JSON.stringify(await r.json(),null,2)}
 document.getElementById("tokenBtn").onclick=()=>show("/api/token");
+document.getElementById("inventoryBtn").onclick=async()=>{const r=await fetch("/api/inventory/source");document.getElementById("inventoryOut").textContent=JSON.stringify(await r.json(),null,2)};
 document.getElementById("pairBtn").onclick=()=>show("/api/market/pair");
 document.getElementById("poolBtn").onclick=()=>show("/api/market/pool");
 </script></body></html>
