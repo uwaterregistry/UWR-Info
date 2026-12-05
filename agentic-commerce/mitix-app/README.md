@@ -8,6 +8,15 @@ A read-only prototype connecting UWR project discovery, Miti-X product documenta
 - Miti-X product and tokenization information: https://www.miti-x.io/
 - QuickSwap is linked for independent user research; this app does not connect to its trading interface.
 
+## UWR Xpress live inventory source
+
+- Official listing: [UWR Xpress Project Listing](https://uwrxpress.uwaterregistry.io/ProjectListing).
+- The public page displays project names, descriptions, listed prices and available RoUs, with keyword, project-type and vintage filters.
+- The page is the current inventory source of truth. Listings, prices and available quantities can change.
+- The page inspection did not establish a stable public JSON/API feed. The app therefore links directly to the live page and exposes its source metadata at `GET /api/inventory/source`; it does not scrape or cache inventory as if it were live structured data.
+- MCP tool: `get_uwrxpress_inventory_source`.
+- No checkout, payment, purchase or credit-retirement operation is exposed.
+
 ## MitiW / USDT market reference
 - Network: Polygon (chain ID 137).
 - MitiW token: `0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a`.
@@ -32,12 +41,14 @@ The project-list adapter requires server-side API credentials and the exact Proj
 - `GET /` — discovery UI
 - `GET /health` — health and read-only mode
 - `GET /api/token` — static MitiW token reference
+- `GET /api/inventory/source` — official UWR Xpress live-inventory source metadata and link
 - `GET /api/market/pair` — static MitiW/USDT pair reference and QuickSwap route URL
 - `GET /api/market/pool` — reads a configured public market-data URL; returns unavailable if not configured
 - `GET /api/projects` — read-only UWR project listing (requires adapter configuration)
 
 ## MCP
 `POST /mcp` exposes read-only tools:
+- `get_uwrxpress_inventory_source`
 - `get_mitiw_token_reference`
 - `get_mitiw_pair_reference`
 - `get_mitiw_pool_market_data`
