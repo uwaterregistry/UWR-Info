@@ -23,6 +23,7 @@
 - [README](README.md): repository scope and navigation.
 - [UWR AI Information and Discovery Guide](agent-discovery.md): source hierarchy and responsible AI interpretation.
 - [What is an RoU?](water-credits/what-are-rous.md): UWR-specific unit explainer.
+- [RoU Standard: verification and water-benefit accounting](standards/rou-standard.md): explanatory crosswalk covering relevant ISO 14064 verification principles, VWBA 2.0 accounting topics, evidence requirements and claim limitations.
 - [FAQ](faq.md): common questions.
 - [Glossary](glossary.md): terminology.
 - [Data interpretation](data-interpretation.md): registry, verification, retirement, token and market records.
