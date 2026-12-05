@@ -64,3 +64,26 @@ export async function poolMarketData() {
     mode: "read-only"
   };
 }
+
+export const UWR_XPRESS_LISTING_URL = "https://uwrxpress.uwaterregistry.io/ProjectListing";
+
+export function inventorySourceReference() {
+  return {
+    source: "UWR Xpress Project Listing",
+    url: UWR_XPRESS_LISTING_URL,
+    role: "public live inventory discovery page",
+    inventoryAuthority: "UWR Xpress",
+    displayedFields: ["project name", "project description", "listed price", "available RoUs"],
+    filtersObserved: ["project keyword", "project type", "vintage"],
+    structuredFeedEndpoint: null,
+    machineReadableFeedConfigured: false,
+    lastPageInspection: "2026-12-05",
+    limitations: [
+      "The public page is the live source of truth; values can change.",
+      "The page inspection confirms visible listing fields, not a stable public JSON/API feed.",
+      "Do not treat a cached page snapshot as current inventory.",
+      "No checkout, payment, credit retirement, or purchase action is exposed by this app."
+    ],
+    mode: "read-only"
+  };
+}
