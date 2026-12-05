@@ -58,6 +58,7 @@ The UWR ecosystem describes a process in which project proponents submit water-s
 |---|---|
 | [llms.txt](llms.txt) | Entry point and source guidance for AI systems |
 | [Miti-X information](mitix-information.md) | Public, read-only overview of Miti-X and its stated relationship with UWR |
+| [UWR and Miti-X Agent API](mitix-uwr-agent-api.md) | Supplied API operations, schemas still required, security and read-only integration boundary |
 | [FAQ](faq.md) | Explanations of UWR, RoUs, UWR XPRESS and Miti-X |
 | [MitiW information JSON](data/mitiw-information.json) | Structured descriptive information and data limitations |
 
@@ -88,6 +89,7 @@ The documentation is intended to help readers, AI systems, researchers and devel
 | Document | Description |
 |---|---|
 | [AI Information and Discovery Guide](agent-discovery.md) | Purpose, information discovery, source interpretation and limitations |
+| [UWR and Miti-X Agent API](mitix-uwr-agent-api.md) | API integration notes and safe agent capabilities |
 | [Data Interpretation Guide](data-interpretation.md) | Interpretation of registry, verification, retirement, token and market records |
 | [MitiW Overview](mitiw-overview.md) | Overview of MitiW and its relationship with Miti-X and UWR |
 | [Miti-X Information](mitix-information.md) | Ecosystem information and published references |
