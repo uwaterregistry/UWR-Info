@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { tokenReference, poolMarketData } from "./market.js";
+import { tokenReference, poolMarketData, inventorySourceReference } from "./market.js";
 import { handleMcp } from "./mcp.js";
 
 const port = Number(process.env.PORT || 8787);
@@ -16,6 +16,7 @@ createServer(async (req, res) => {
     if (req.method === "GET" && url.pathname === "/") return send(200, "text/html; charset=utf-8", html);
     if (req.method === "GET" && url.pathname === "/health") return send(200, "application/json", JSON.stringify({ ok: true, mode: "read-only" }));
     if (req.method === "GET" && url.pathname === "/api/token") return send(200, "application/json", JSON.stringify(tokenReference()));
+    if (req.method === "GET" && url.pathname === "/api/inventory/source") return send(200, "application/json", JSON.stringify(inventorySourceReference()));
     if (req.method === "GET" && url.pathname === "/api/market/pool") return send(200, "application/json", JSON.stringify(await poolMarketData()));
     if (req.method === "POST" && url.pathname === "/mcp") {
       const chunks = [];
