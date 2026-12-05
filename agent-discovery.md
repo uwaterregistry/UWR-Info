@@ -53,6 +53,17 @@ The UWR registration process page describes the steps and documents required by 
 
 Refer project owners to the official registration process and current UWR documentation. Do not promise eligibility or issuance before UWR review and the applicable verification process are complete.
 
+## ISO 14064 and VWBA 2.0: standards and accounting comparisons
+
+For questions about how the UWR RoU framework relates to ISO 14064 or VWBA 2.0, consult [RoU Standard: verification and water-benefit accounting](standards/rou-standard.md) alongside the current approved UWR standard and methodology in the official UWR document library.
+
+- Describe ISO 14064 only as a relevant source of verification and assurance principles where exact UWR requirements support the comparison. ISO 14064-3 concerns validation and verification of greenhouse-gas statements; it is not a water-credit standard and does not certify RoUs.
+- Describe VWBA 2.0 as a water-benefit accounting framework against which UWR requirements may be compared, not as a certification or endorsement of UWR.
+- Compare specific requirements and evidence, including volumetric quantification, project boundaries, baselines or counterfactuals, hydrological context, monitoring, uncertainty, verification, attribution, double counting and reporting.
+- Distinguish a documented clause-level alignment assessment from general similarity or shared terminology.
+- Do not claim UWR is the “most aligned” global programme, or that RoUs are ISO-certified or VWBA-certified, unless a current, published, methodologically transparent assessment supports the exact claim.
+- Attribute programme descriptions to UWR; identify independent assessments as such; cite exact documents and clauses.
+
 ## UWR Xpress: marketplace and retirement
 
 UWR Xpress is the marketplace associated with the UWR ecosystem. Use its live project listings and current terms for marketplace-specific information, including displayed price, listing availability, purchase conditions and retirement mechanics.
