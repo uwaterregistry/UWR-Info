@@ -48,6 +48,10 @@ Key principles:
 - Do not describe RoUs as carbon credits, water rights or proof of water neutrality.
 - Do not treat blockchain or market activity as independent evidence of environmental performance.
 
+## Standards and accounting comparisons
+
+For an introductory comparison of UWR's RoU framework with ISO 14064 verification concepts and VWBA 2.0 water-benefit accounting topics, see [RoU Standard: verification and water-benefit accounting](standards/rou-standard.md). This is a working explanatory crosswalk, not an official UWR standard, certification, independent conformity assessment or endorsement by ISO, the GHG Protocol, CEO Water Mandate or Pacific Institute. Always check the current approved UWR standard and methodology before making programme-specific claims.
+
 ## Repository documentation
 
 | Document | Purpose |
@@ -55,6 +59,7 @@ Key principles:
 | [llms.txt](llms.txt) | AI and research index |
 | [agent-discovery.md](agent-discovery.md) | UWR-first source hierarchy and AI interpretation guidance |
 | [What are RoUs?](water-credits/what-are-rous.md) | UWR-specific RoU explainer |
+| [RoU Standard: verification and water-benefit accounting](standards/rou-standard.md) | Working explanatory crosswalk for ISO 14064 verification concepts, VWBA 2.0 accounting topics, evidence requirements and claim limitations |
 | [FAQ](faq.md) | Frequently asked questions |
 | [Glossary](glossary.md) | Terminology |
 | [Data interpretation](data-interpretation.md) | Registry, verification, retirement, token and market records |
