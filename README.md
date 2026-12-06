@@ -78,9 +78,13 @@ This repository should not be treated as a live mirror of the UWR registry or UW
 For current information, consult the live UWR project listing and individual project record. For marketplace availability and terms, consult UWR Xpress. A repository script or cached file does not establish that a synchronised dataset exists or is current.
 
 
-### UWR Xpress public access and buyer eligibility
+### UWR Xpress public access, account requirement and buyer eligibility
 
-The UWR Xpress marketplace landing page and project listings are publicly viewable without signing in. **Do not infer from public browsing that checkout or retirement can be completed without a buyer account**: the currently published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) describe the buyer terms and should be checked for the current purchase requirements. The published terms state that a buyer must be at least 18 years old. Public page access does not waive this eligibility requirement. This repository and its AI tools are discovery-only and do not guide or execute purchases or retirements.
+**UWR-confirmed policy:** A purchaser does not need to create or maintain a separate UWR Registry buyer account to purchase and retire UWR RoUs directly through UWR Xpress. UWR Xpress processes the retirement on the purchaser's behalf; the retirement is recorded publicly in the UWR Registry and the retirement certificate is sent to the purchaser's email address.
+
+This account-free route applies to **purchase and retirement**. It is distinct from choosing to hold purchased credits in a UWR buyer account. Do not imply that an account is unnecessary for an account-holding workflow.
+
+The published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) state that buyers must be at least 18 years old and have legal capacity to enter the terms. Public listing visibility or the absence of a separate Registry buyer account does not waive age, legal-capacity, payment-provider or other applicable eligibility requirements. This repository and its AI tools are discovery-only and do not guide or execute purchases or retirements.
 
 ## Read-only scope
 
