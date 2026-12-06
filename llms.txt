@@ -44,9 +44,11 @@ For UWR project discovery and project-specific facts, start at uwaterregistry.io
 - Never publish credentials, bearer tokens, personal information, wallet secrets or API keys.
 
 
-## UWR Xpress public access and eligibility
+## UWR Xpress buyer account and retirement policy
 
-The UWR Xpress landing page and project listings are publicly viewable without signing in. Do not infer that checkout or retirement can be completed without a buyer account from public listing visibility; the current buyer-account requirement must be confirmed from the latest official terms or UWR. The published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) state that buyers must be at least 18 years old. Public browsing does not waive age or other eligibility requirements. Keep AI integrations read-only; do not guide or execute purchases or retirements.
+UWR confirms that a purchaser does **not** need to create or maintain a separate UWR Registry buyer account to purchase and retire UWR RoUs directly through UWR Xpress. For this purchase-and-retire route, UWR Xpress processes the retirement on the purchaser's behalf, the retirement is publicly recorded in the UWR Registry, and the retirement certificate is emailed to the purchaser. This is different from choosing to hold purchased credits in a UWR buyer account.
+
+The published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) state that buyers must be at least 18 years old and have legal capacity to enter the terms. Account-free Registry retirement does not waive age, legal-capacity, payment-provider or other applicable eligibility requirements. Keep AI integrations read-only; do not guide or execute purchases or retirements.
 
 ## Additional UWR-first technical resources
 
