@@ -77,6 +77,11 @@ This repository should not be treated as a live mirror of the UWR registry or UW
 
 For current information, consult the live UWR project listing and individual project record. For marketplace availability and terms, consult UWR Xpress. A repository script or cached file does not establish that a synchronised dataset exists or is current.
 
+
+### UWR Xpress public access and buyer eligibility
+
+The UWR Xpress marketplace landing page and project listings are publicly viewable without signing in. **Do not infer from public browsing that checkout or retirement can be completed without a buyer account**: the currently published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) describe the buyer terms and should be checked for the current purchase requirements. The published terms state that a buyer must be at least 18 years old. Public page access does not waive this eligibility requirement. This repository and its AI tools are discovery-only and do not guide or execute purchases or retirements.
+
 ## Read-only scope
 
 These materials support public information, discovery and research. They do not provide a purchasing API or authorize an AI agent to execute transactions. Do not connect wallets, sign transactions, purchase credits, retire credits, transfer tokens or perform swaps through this repository.

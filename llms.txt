@@ -43,6 +43,11 @@ For UWR project discovery and project-specific facts, start at uwaterregistry.io
 - The initial agent integration is read-only. Do not initiate purchases, payments, wallet connections, tokenization, transfers, swaps or retirement transactions.
 - Never publish credentials, bearer tokens, personal information, wallet secrets or API keys.
 
+
+## UWR Xpress public access and eligibility
+
+The UWR Xpress landing page and project listings are publicly viewable without signing in. Do not infer that checkout or retirement can be completed without a buyer account from public listing visibility; the current buyer-account requirement must be confirmed from the latest official terms or UWR. The published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) state that buyers must be at least 18 years old. Public browsing does not waive age or other eligibility requirements. Keep AI integrations read-only; do not guide or execute purchases or retirements.
+
 ## Additional UWR-first technical resources
 
 - [RoU Standard: verification and water-benefit accounting](standards/rou-standard.md)

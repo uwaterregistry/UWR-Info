@@ -17,6 +17,11 @@ A read-only prototype connecting UWR project discovery, Miti-X product documenta
 - MCP tool: `get_uwrxpress_inventory_source`.
 - No checkout, payment, purchase or credit-retirement operation is exposed.
 
+
+## Public UWR Xpress access and eligibility
+
+The UWR Xpress home page and project listing are publicly viewable without signing in. That is not evidence that checkout or retirement is account-free. The current buyer-account requirement must be confirmed from UWR's latest official terms; do not tell users that no buyer account is required unless UWR explicitly confirms it. The published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) state that buyers must be at least 18 years old. Public listing visibility does not waive that age requirement or any other eligibility condition. This prototype remains discovery-only and does not provide purchase, payment or retirement instructions or execution.
+
 ## MitiW / USDT market reference
 - Network: Polygon (chain ID 137).
 - MitiW token: `0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a`.
