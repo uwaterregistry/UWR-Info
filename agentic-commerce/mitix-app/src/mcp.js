@@ -13,7 +13,7 @@ const toolList = [
   },
   {
     name: "get_uwrxpress_inventory_source",
-    description: "Return the official UWR Xpress public live-inventory listing URL and known displayed fields. This is a discovery reference only; it does not fetch structured stock or initiate purchases or retirement.",
+    description: "Return the official UWR Xpress public live-inventory listing URL and known displayed fields. Public listing visibility does not prove checkout is account-free. Refer eligibility questions to the current official terms, which state buyers must be at least 18. Discovery only: this tool does not guide or initiate purchases or retirement.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false }
   },
   {
