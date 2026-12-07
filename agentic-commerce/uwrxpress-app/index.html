@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover water stewardship projects through the official UWR Xpress marketplace.">
+<title>UWR Xpress | Project Discovery Assistant</title>
+<style>
+:root{color-scheme:light;--navy:#08283a;--blue:#087e9b;--aqua:#dff5f5;--ink:#153747;--muted:#5b7480;--line:#d5e4e8;--paper:#f5fafb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}
+a{color:var(--blue);font-weight:650}main{max-width:1120px;margin:auto;padding:24px 20px 56px}
+header{background:linear-gradient(125deg,#062b40,#0a6174);color:white;padding:34px clamp(20px,5vw,54px);border-radius:22px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:#9ee7e7}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.02;max-width:760px;margin:14px 0}
+header p{max-width:720px;color:#d8edf0;font-size:18px}
+.pill{display:inline-block;border:1px solid #80c8cf;border-radius:99px;padding:5px 11px;font-size:12px;font-weight:750;color:#c9f4ef}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:12px 17px;border-radius:10px;text-decoration:none;font-weight:800;background:#a9edf0;color:#062b40}
+.btn.secondary{background:transparent;border:1px solid #8dcbd1;color:white}
+section{margin-top:22px}.panel{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 5px 20px #0a35400a}
+h2{font-size:23px;margin:0 0 8px}h3{margin:0 0 6px;font-size:17px}
+.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input,select{width:100%;padding:12px;border:1px solid #c6d9df;border-radius:9px;font:inherit;background:white;color:var(--ink)}
+button{border:0;border-radius:9px;background:var(--blue);color:white;padding:12px 17px;font:inherit;font-weight:800;cursor:pointer}
+.result{margin-top:14px;background:#edf8f8;border:1px solid #c5e7e8;border-radius:10px;padding:14px;white-space:pre-wrap}
+.market{padding:0;overflow:hidden}.market-head{padding:22px 22px 0}.market iframe{display:block;width:100%;height:820px;border:0;background:white;margin-top:18px}
+.callout{background:#eff8f8;border-left:4px solid var(--blue);padding:13px 16px;border-radius:8px;color:#375966}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.mini{background:#f7fbfc;border:1px solid var(--line);border-radius:12px;padding:16px}
+footer{margin-top:26px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}
+@media(max-width:640px){main{padding:12px}.market iframe{height:680px}header{border-radius:15px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="eyebrow">Universal Water Registry · Marketplace discovery</div>
+<h1>Discover water stewardship projects.</h1>
+<p>Explore verified water-conservation project listings through UWR Xpress. Use this assistant to shape your search, then view current project information on the official marketplace.</p>
+<span class="pill">OFFICIAL MARKETPLACE · DISCOVERY ASSISTANT</span>
+<div class="actions">
+<a class="btn" href="https://uwrxpress.uwaterregistry.io/ProjectListing" target="_blank" rel="noopener noreferrer">Explore UWR Xpress projects ↗</a>
+<a class="btn secondary" href="https://www.uwaterregistry.io/RouListing" target="_blank" rel="noopener noreferrer">UWR Registry ↗</a>
+</div>
+</header>
+
+<section class="panel" aria-labelledby="guide-title">
+<h2 id="guide-title">Your project discovery brief</h2>
+<p class="muted">Describe the type of water activity you want to explore. This helper prepares search criteria; it does not query or reproduce live marketplace inventory.</p>
+<div class="grid">
+<div><label for="keyword">Keyword or water activity</label><input id="keyword" placeholder="e.g. groundwater recharge, rainwater harvesting"></div>
+<div><label for="type">Project type</label><select id="type"><option value="">Any project type</option><option>Rainwater harvesting</option><option>Groundwater recharge</option><option>Wastewater reuse</option><option>Water conservation</option><option>Wetland or pond restoration</option><option>Other / not sure</option></select></div>
+<div><label for="location">Preferred location (optional)</label><input id="location" placeholder="e.g. Gujarat, India"></div>
+<div><label for="vintage">Vintage (optional)</label><input id="vintage" placeholder="e.g. 2014 onwards"></div>
+</div>
+<button id="prepare">Prepare my search brief</button>
+<div id="brief" class="result" hidden aria-live="polite"></div>
+<p class="muted">Next, open the official listing and apply its available keyword, project-type and vintage filters. Project details, displayed prices and available RoUs may change.</p>
+</section>
+
+<section class="panel">
+<h2>How to explore a project</h2>
+<div class="cards">
+<div class="mini"><h3>1 · Search the listing</h3><p class="muted">Use the marketplace's own search and filters to find relevant projects.</p></div>
+<div class="mini"><h3>2 · Open project details</h3><p class="muted">Review the project description, location, vintage, listed price and availability on the official project page.</p></div>
+<div class="mini"><h3>3 · Check the evidence</h3><p class="muted">Read the project information and registry references. Match the project outcome to the claim you intend to make.</p></div>
+</div>
+</section>
+
+<section class="panel market" id="marketplace">
+<div class="market-head">
+<h2>Official UWR Xpress Project Listing</h2>
+<p class="muted">This embedded page is served directly by UWR Xpress. If it is blocked by browser framing rules, use the direct link below.</p>
+<a href="https://uwrxpress.uwaterregistry.io/ProjectListing" target="_blank" rel="noopener noreferrer">Open the official marketplace in a new tab ↗</a>
+</div>
+<iframe title="Official UWR Xpress Project Listing" src="https://uwrxpress.uwaterregistry.io/ProjectListing" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</section>
+
+<section class="panel">
+<h2>Buyer account and eligibility information</h2>
+<div class="callout">
+<strong>UWR-confirmed account policy:</strong> a separate UWR Registry buyer account is not required for the direct purchase-and-retire route on UWR Xpress. UWR Xpress processes retirement, records it in the UWR Registry and emails the retirement certificate.
+</div>
+<p class="muted">This does not waive eligibility requirements. The published UWR Xpress terms require buyers to be at least 18 years old and have legal capacity. Review the <a href="https://uwrxpress.uwaterregistry.io/TermsandConditions" target="_blank" rel="noopener noreferrer">official terms</a>.</p>
+<p class="callout">This app is a discovery and information interface only. It does not collect payment details, create orders, purchase credits, initiate retirements, connect wallets or sign transactions.</p>
+</section>
+
+<footer>
+<strong>Source of truth:</strong> <a href="https://uwrxpress.uwaterregistry.io/ProjectListing">UWR Xpress Project Listing</a> · <a href="https://www.uwaterregistry.io/RouListing">UWR Registry RoU Listing</a> · <a href="https://uwrxpress.uwaterregistry.io/TermsandConditions">UWR Xpress Terms</a>.<br>
+No live inventory feed is integrated into this app. Do not rely on screenshots, cached content or generated summaries for current prices or availability.
+</footer>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+byId("prepare").addEventListener("click", () => {
+  const fields = [
+    ["Keyword", byId("keyword").value.trim()],
+    ["Project type", byId("type").value],
+    ["Location", byId("location").value.trim()],
+    ["Vintage", byId("vintage").value.trim()]
+  ].filter(([,value]) => value);
+  const text = fields.length
+    ? "UWR Xpress project search criteria\n" + fields.map(([key,value]) => key + ": " + value).join("\n") + "\n\nOpen the official listing and apply the available filters. Confirm all current details on the project page."
+    : "No search criteria entered. Open the official UWR Xpress Project Listing to browse all current projects.";
+  byId("brief").textContent = text;
+  byId("brief").hidden = false;
+});
+</script>
+</body>
+</html>
