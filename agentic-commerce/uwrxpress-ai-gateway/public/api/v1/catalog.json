@@ -1,0 +1,14 @@
+{
+  "name": "UWR Xpress public discovery catalog",
+  "read_only": true,
+  "official_marketplace": "https://uwrxpress.uwaterregistry.io/ProjectListing",
+  "official_registry": "https://www.uwaterregistry.io/RouListing",
+  "project_types_to_explore": [
+    "Rainwater harvesting",
+    "Groundwater recharge",
+    "Wastewater recycling and reuse",
+    "Water conservation"
+  ],
+  "live_inventory_feed_confirmed": false,
+  "instruction": "Use the official UWR Xpress marketplace to confirm current projects, prices, availability and status. This catalog is not live inventory."
+}

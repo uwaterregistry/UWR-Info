@@ -1,0 +1,35 @@
+# UWR Xpress AI Gateway
+
+Independent, read-only discovery gateway for public UWR and UWR Xpress information.
+
+## Website
+- GitHub Pages project site (after deployment): https://uwaterregistry.github.io/UWR-Info/
+
+## Static agent interfaces
+- Agent metadata: ./.well-known/agent.json
+- Catalog JSON: ./api/v1/catalog.json
+- Knowledge JSON: ./api/v1/knowledge.json
+- Sources JSON: ./api/v1/sources.json
+- This file: ./llms.txt
+
+## Official sources
+- UWR Xpress live marketplace: https://uwrxpress.uwaterregistry.io/ProjectListing
+- UWR Registry RoU listings: https://www.uwaterregistry.io/RouListing
+- UWR Xpress terms: https://uwrxpress.uwaterregistry.io/TermsandConditions
+- UWR registration process: https://www.uwaterregistry.io/RouListing/RegistrationProcess
+- UWR-Info: https://github.com/uwaterregistry/UWR-Info
+- Miti-X: https://www.miti-x.io
+
+## Data integrity
+- Do not invent listings, prices, available quantities, vintage or retirement status.
+- No live inventory API/feed has been confirmed. Verify current marketplace details directly on UWR Xpress.
+- Attribute RoU model and methodology descriptions to UWR; do not present them as independent verification.
+- UWR describes one RoU as 1,000 litres (1 cubic metre) of verified water-conservation outcome.
+- RoUs are not carbon credits or water rights.
+- UWR confirms a separate UWR Registry buyer account is not required for the direct purchase-and-retirement route through UWR Xpress. UWR Xpress terms require users to be at least 18 and have legal capacity.
+
+## Runtime limitation
+GitHub Pages serves static files only. It does not host the gateway's dynamic API or MCP server. The Worker source is retained for separate backend deployment; do not claim MCP is live until deployed and tested.
+
+## Transaction boundaries
+Read-only information service. No purchase preparation, checkout, payments, credit retirement, wallet connection, signing, tokenization or trading tools are provided.
