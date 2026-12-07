@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "topic": "What is a Rainwater Offset Unit (RoU)?",
+      "answer": "UWR describes one RoU as representing 1,000 litres (1 cubic metre) of verified water-conservation outcome, potentially including rainwater harvesting, groundwater recharge, water reuse or conservation. This describes UWR's model and is not independent verification of an individual project.",
+      "source": "https://www.uwaterregistry.io/RouListing"
+    },
+    {
+      "topic": "What is UWR Xpress?",
+      "answer": "UWR Xpress is the marketplace associated with the Universal Water Registry. Its live Project Listing is the authoritative source for current marketplace listings. This gateway does not mirror or estimate live prices, inventory or availability.",
+      "source": "https://uwrxpress.uwaterregistry.io/ProjectListing"
+    },
+    {
+      "topic": "Buyer account and eligibility",
+      "answer": "UWR confirms that a separate UWR Registry buyer account is not required for the direct purchase-and-retirement route through UWR Xpress. UWR Xpress processes retirement on the purchaser's behalf; the retirement is recorded in UWR Registry and a certificate is emailed. UWR Xpress terms require users to be at least 18 and have legal capacity. This gateway does not facilitate transactions.",
+      "source": "https://uwrxpress.uwaterregistry.io/TermsandConditions"
+    },
+    {
+      "topic": "Are RoUs carbon credits or water rights?",
+      "answer": "UWR positions RoUs as water-conservation credits. They should not be described as carbon credits or water rights. Claims should align with the underlying verified water outcome and applicable UWR documentation.",
+      "source": "https://www.uwaterregistry.io/RouListing"
+    }
+  ],
+  "attribution": "UWR methodology and model descriptions are attributed to UWR and are not represented as independent assurance."
+}
