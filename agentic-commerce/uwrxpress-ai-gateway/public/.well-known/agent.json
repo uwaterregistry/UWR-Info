@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "name": "UWR Xpress AI Gateway",
+  "description": "Independent, read-only discovery gateway for public UWR and UWR Xpress information.",
+  "homepage": "https://uwaterregistry.github.io/UWR-Info/",
+  "marketplace": "https://uwrxpress.uwaterregistry.io/ProjectListing",
+  "registry": "https://www.uwaterregistry.io/RouListing",
+  "interfaces": {
+    "catalog": "https://uwaterregistry.github.io/UWR-Info/api/v1/catalog.json",
+    "knowledge": "https://uwaterregistry.github.io/UWR-Info/api/v1/knowledge.json",
+    "sources": "https://uwaterregistry.github.io/UWR-Info/api/v1/sources.json",
+    "llms": "https://uwaterregistry.github.io/UWR-Info/llms.txt"
+  },
+  "capabilities": ["public-knowledge", "source-discovery", "marketplace-handoff"],
+  "transaction_capabilities": [],
+  "runtime_note": "GitHub Pages is static hosting. No live MCP server or dynamic API is provided by this site."
+}
