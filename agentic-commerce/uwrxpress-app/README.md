@@ -44,7 +44,7 @@ The server listens on port 8788 by default (or the hosting platform's `PORT`).
 - `GET /` — UWR Xpress discovery interface.
 - `GET /health` — health check.
 - `GET /.well-known/agent.json` — agent discovery metadata.
-- `mcp.js` — read-only MCP tool definitions and handler. This file is a module, not yet exposed as a network MCP endpoint by the web server.
+- `POST /mcp` — read-only JSON-RPC MCP endpoint exposing marketplace discovery, search-brief preparation and buyer-policy explanation tools.
 
 ## Deployment
 
