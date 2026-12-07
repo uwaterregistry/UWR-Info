@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"name":"UWR Xpress live marketplace","url":"https://uwrxpress.uwaterregistry.io/ProjectListing","purpose":"Authoritative source for current listings, prices and availability."},
+    {"name":"UWR Registry RoU listings","url":"https://www.uwaterregistry.io/RouListing","purpose":"Official registry project records."},
+    {"name":"UWR Xpress terms","url":"https://uwrxpress.uwaterregistry.io/TermsandConditions","purpose":"Marketplace terms and eligibility."},
+    {"name":"UWR registration process","url":"https://www.uwaterregistry.io/RouListing/RegistrationProcess","purpose":"Published registration process."},
+    {"name":"UWR-Info","url":"https://github.com/uwaterregistry/UWR-Info","purpose":"Public AI discovery documentation."},
+    {"name":"Miti-X","url":"https://www.miti-x.io","purpose":"Miti-X ecosystem information."}
+  ]
+}
