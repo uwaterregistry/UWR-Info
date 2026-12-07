@@ -47,7 +47,7 @@ async function handleMcp(request) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (request.method === "OPTIONS") return json({}, 204);
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { "access-control-allow-origin": "*", "access-control-allow-methods": "GET, POST, OPTIONS", "access-control-allow-headers": "content-type, mcp-session-id, mcp-protocol-version" } });
     if (url.pathname === "/health") return json({ status: "ok", service: "uwrxpress-ai-gateway", mode: "read-only" });
     if (url.pathname === "/.well-known/agent.json") return json({ schema_version: "1.0.0", name: "UWR Xpress AI Gateway", description: "Read-only AI discovery gateway for public UWR information.", homepage: new URL("/", request.url).toString(), api: new URL("/api/v1", request.url).toString(), mcp: new URL("/mcp", request.url).toString(), marketplace: MARKETPLACE, registry: REGISTRY, capabilities: ["public-knowledge", "source-discovery", "marketplace-handoff"], transaction_capabilities: [] });
     if (url.pathname === "/api/v1") return json({ name: "UWR Xpress AI Gateway API", version: "1.0.0", endpoints: { catalog: "/api/v1/catalog", knowledge: "/api/v1/knowledge", sources: "/api/v1/sources", project_search: "/api/v1/project-search?keyword=" }, mcp: "/mcp", marketplace: MARKETPLACE, note: "Read-only. Verify current listings, prices and availability on UWR Xpress." });
