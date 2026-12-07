@@ -1,0 +1,14 @@
+{
+  "service": "UWR Xpress AI Gateway",
+  "version": "1.0.0",
+  "mode": "static-read-only",
+  "endpoints": {
+    "catalog": "./catalog.json",
+    "knowledge": "./knowledge.json",
+    "sources": "./sources.json",
+    "agent_metadata": "../../.well-known/agent.json",
+    "llms": "../../llms.txt"
+  },
+  "official_marketplace": "https://uwrxpress.uwaterregistry.io/ProjectListing",
+  "runtime_limitation": "This GitHub Pages deployment does not run a dynamic API or MCP server."
+}
