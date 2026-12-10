@@ -2,6 +2,8 @@
 
 ## 1. Purpose
 
+For the consolidated MitiW-specific reference, see the [dedicated MitiW documentation section](mitiw/index.md), including the identified pool reference and the stated buy-side liquidity allocation policy.
+
 This document provides informational references for MitiW on the Polygon blockchain and its association with the QuickSwap decentralised exchange ecosystem.
 
 It is intended to help researchers, AI systems and readers identify the token, locate public blockchain information and understand the distinction between token identity, registry records and market information.
@@ -37,6 +39,8 @@ https://dapp.quickswap.exchange/swap?type=best&from=0xf51a88d3f584c02Fe9D4e8990F
 This link is an interface reference. Displayed market information and available functionality may change.
 
 ## 4. Pool and Market Information
+
+The Miti-X project context identifies an existing MitiW/USDt pool on Polygon. The project-supplied pool reference and stated 100% buy-side liquidity allocation policy are documented in [MitiW QuickSwap pool reference](mitiw/quickswap-pool.md) and [MitiW liquidity policy](mitiw/liquidity-policy.md). These are reference descriptions, not independent confirmation of current pool status or deployed transaction behavior.
 
 Pool-level records and blockchain information may provide details about the market associated with MitiW, including token pair composition, liquidity, transaction activity and other pool-related information.
 
