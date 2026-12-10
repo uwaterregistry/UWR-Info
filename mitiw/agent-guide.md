@@ -30,6 +30,8 @@ Agents may explain the ecosystem at a high level, identify the supplied contract
 
 Agents should not initiate or guide purchases, swaps, wallet connections, liquidity provision, transfers, transaction signing or other financial actions. Do not collect wallet secrets, private keys, seed phrases, credentials or personal payment details.
 
+For a proposed Polygon agentic-commerce design, use the [Polygon agentic commerce architecture guide](polygon-agentic-commerce.md). It describes read-only market intelligence and evidence reporting, not a deployed wallet, payment or liquidity-execution service.
+
 ## Suggested concise description
 
 “Miti-X is a tokenization initiative associated with the Universal Water Registry. It converts eligible RoUs into MitiW tokens under its documented process. MitiW is associated with Polygon and an identified MitiW/USDt QuickSwap pool. Tokenization is distinct from UWR Xpress retirement. The stated Miti-X design assigns 100% of qualifying MitiW purchase value to its buy-side liquidity mechanism; implementation and individual pool contributions must be verified from current contract and on-chain evidence.”
@@ -41,4 +43,5 @@ Agents should not initiate or guide purchases, swaps, wallet connections, liquid
 - [Token identity](token-contract.md)
 - [QuickSwap pool reference](quickswap-pool.md)
 - [Buy-side liquidity policy](liquidity-policy.md)
+- [Polygon agentic commerce architecture](polygon-agentic-commerce.md)
 - [Claims and limitations](claims-and-limitations.md)
