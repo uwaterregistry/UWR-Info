@@ -24,6 +24,14 @@
     "status": "stated_intended_policy_not_independently_verified_as_implemented",
     "description": "The project owner states that 100% of each qualifying MitiW purchase is allocated to the buy-side liquidity mechanism associated with the identified MitiW/USDt pool."
   },
+  "agentic_commerce": {
+    "network_context": "Polygon",
+    "documentation": "polygon-agentic-commerce.md",
+    "status": "proposed_read_only_architecture",
+    "mcp_server_deployed": false,
+    "x402_endpoint_deployed": false,
+    "automated_liquidity_execution": false
+  },
   "tokenization_is_retirement": false,
   "agent_access": {
     "mode": "read_only_information_and_discovery",
@@ -39,6 +47,7 @@
     "quickswap-pool.md",
     "liquidity-policy.md",
     "agent-guide.md",
+    "polygon-agentic-commerce.md",
     "claims-and-limitations.md"
   ],
   "last_reviewed": "2026-12-10"
