@@ -151,10 +151,11 @@ export async function getLiquidityEvents(fromBlock?: number, toBlock?: number) {
 }
 
 export async function buildEvidenceReport() {
-  const [pool, trades, liquidityEvents] = await Promise.all([
+  const [pool, trades, liquidityEvents, sizeIndicator] = await Promise.all([
     getPoolSnapshot(),
     getRecentTrades(10),
-    getLiquidityEvents()
+    getLiquidityEvents(),
+    getUnderOneUsdtIndicator(1)
   ]);
   return {
     reportType: "MitiW public market and liquidity evidence report",
@@ -163,6 +164,7 @@ export async function buildEvidenceReport() {
     pool,
     trades,
     liquidityEvents,
+    sizeIndicator,
     conclusion: "The stated 100% buy-side allocation policy is not certified by this report. Verify each relevant purchase-to-liquidity flow using transaction-level evidence and the responsible contract/operator records."
   };
 }
