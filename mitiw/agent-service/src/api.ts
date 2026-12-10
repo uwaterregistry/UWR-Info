@@ -37,7 +37,8 @@ const server = createServer(async (req, res) => {
     }
     if (req.method !== "GET") return send(405, { error: "Read-only REST service: GET only." });
     if (url.pathname === "/health") return send(200, { ok: true, service: "mitiw-readonly-agent-service", mcp: "/mcp", checkedAt: new Date().toISOString() });
-    if (url.pathname === "/api/mitiw/reference") return send(200, getReference());\n    if (url.pathname === "/api/mitiw/benchmark") return send(200, await getBenchmark());
+    if (url.pathname === "/api/mitiw/reference") return send(200, getReference());
+    if (url.pathname === "/api/mitiw/benchmark") return send(200, await getBenchmark());
     if (url.pathname === "/api/mitiw/pool") return send(200, await getPoolSnapshot());
     if (url.pathname === "/api/mitiw/trades") return send(200, await getRecentTrades(Number(url.searchParams.get("limit") ?? 10)));
     if (url.pathname === "/api/mitiw/liquidity-events") {
@@ -52,4 +53,5 @@ const server = createServer(async (req, res) => {
     res.destroy(e instanceof Error ? e : undefined);
   }
 });
-server.listen(port, "0.0.0.0", () => process.stdout.write(`MitiW REST + Streamable HTTP MCP service listening on ${port}\n`));
+server.listen(port, "0.0.0.0", () => process.stdout.write(`MitiW REST + Streamable HTTP MCP service listening on ${port}
+`));
