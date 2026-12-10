@@ -3,7 +3,8 @@ services:
     name: uwr-mitiw-readonly-agent
     runtime: node
     plan: free
-    buildCommand: npm ci && npm run build
+    rootDir: ./mitiw/agent-service
+    buildCommand: npm install && npm run build
     startCommand: npm start
     healthCheckPath: /health
     envVars:

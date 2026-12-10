@@ -1,0 +1,51 @@
+name: MitiW read-only service checks
+
+on:
+  pull_request:
+    paths:
+      - "mitiw/agent-service/**"
+      - ".github/workflows/mitiw-agent-service.yml"
+  push:
+    branches: [main]
+    paths:
+      - "mitiw/agent-service/**"
+      - ".github/workflows/mitiw-agent-service.yml"
+  workflow_dispatch:
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mitiw/agent-service
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run build
+      - name: Start REST and MCP service
+        run: |
+          npm start > /tmp/mitiw-service.log 2>&1 &
+          echo $! > /tmp/mitiw-service.pid
+      - name: Wait for health
+        run: |
+          for i in {1..30}; do
+            if curl --fail http://127.0.0.1:3000/health; then exit 0; fi
+            sleep 2
+          done
+          cat /tmp/mitiw-service.log
+          exit 1
+      - name: Test REST endpoints
+        run: |
+          for path in /health /api/mitiw/reference /api/mitiw/pool /api/mitiw/trades?limit=1 /api/mitiw/liquidity-events /api/mitiw/report; do
+            echo "Testing $path"
+            curl --fail --silent --show-error "http://127.0.0.1:3000$path" > /tmp/response.json
+            node -e "JSON.parse(require('fs').readFileSync('/tmp/response.json','utf8'))"
+          done
+      - name: Test all five MCP tools over Streamable HTTP
+        run: node scripts/mcp-smoke.js
+      - name: Service log on failure
+        if: failure()
+        run: cat /tmp/mitiw-service.log
