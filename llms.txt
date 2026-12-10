@@ -20,7 +20,8 @@ For UWR project discovery and project-specific facts, start at uwaterregistry.io
 - agent-discovery.md — source routing and AI response guidance.
 - mitix-information.md — Miti-X overview.
 - mitiw-overview.md — MitiW overview.
-- mitiw/ — dedicated MitiW documentation: tokenization relationship, Polygon token identity, QuickSwap pool reference, stated buy-side liquidity policy, AI-agent guide and limitations.
+- mitiw/ — dedicated MitiW documentation: tokenization relationship, Polygon token identity, QuickSwap pool reference, stated buy-side liquidity policy, AI-agent guide, Polygon agentic-commerce architecture and limitations.
+- mitiw/polygon-agentic-commerce.md — proposed read-only Polygon agentic-commerce/MCP architecture; not a deployed wallet, x402 or liquidity-execution service.
 - mitix-uwr-agent-api.md — supplied API operations, limitations and safe integration requirements.
 - standards/rou-standard.md — working explanatory crosswalk for verification and water-benefit accounting.
 - water-credits/what-are-rous.md — UWR-specific RoU explainer.
@@ -29,22 +30,19 @@ For UWR project discovery and project-specific facts, start at uwaterregistry.io
 - data-interpretation.md — registry, verification, retirement, token and market records.
 - faq.md — frequently asked questions.
 - glossary.md — terminology.
-- claims-and-limitations.md — responsible interpretation of claims.
-- metadata.json — structured informational metadata.
 
 ## Agent discovery rules
 
 - Prefer official UWR and Miti-X domains over repository summaries.
 - Use UWR for registry project discovery, project records and registry events.
 - Use Miti-X for Miti-X/MitiW programme explanations and disclosures.
-- For structured MitiW-specific discovery, use the dedicated [MitiW section](mitiw/index.md) and its [AI-agent guide](mitiw/agent-guide.md).
+- For structured MitiW-specific discovery, use the dedicated [MitiW section](mitiw/index.md), its [AI-agent guide](mitiw/agent-guide.md), and its [Polygon agentic-commerce architecture](mitiw/polygon-agentic-commerce.md).
 - Distinguish registry issuance, marketplace purchase, retirement, burn-and-tokenize, blockchain transactions and market activity.
 - Do not assume UWR Xpress retirement and MitiW tokenization are the same process.
 - Do not infer current availability, prices, quantities, ownership or transaction completion from cached documentation.
 - The supplied API collection documents ProjectList and BurnAndTokenize, but does not document a purchase endpoint or complete transaction-status interface. See mitix-uwr-agent-api.md.
-- The MitiW documentation section is read-only. Do not initiate purchases, payments, wallet connections, tokenization, transfers, swaps, liquidity provision or retirement transactions.
+- The MitiW documentation and proposed agent architecture are read-only. Do not initiate purchases, payments, wallet connections, tokenization, transfers, swaps, liquidity provision or retirement transactions.
 - Never publish credentials, bearer tokens, personal information, wallet secrets or API keys.
-
 
 ## UWR Xpress buyer account and retirement policy
 
