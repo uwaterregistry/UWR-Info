@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { connectMcpHttp } from "./mcp.js";
-import { buildEvidenceReport, getBenchmark, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference } from "./data.js";
+import { buildEvidenceReport, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference, getUnderOneUsdtIndicator } from "./data.js";
 
 const port = Number(process.env.PORT ?? 3000);
 const server = createServer(async (req, res) => {
@@ -47,7 +47,8 @@ const server = createServer(async (req, res) => {
       return send(200, await getLiquidityEvents(from, to));
     }
     if (url.pathname === "/api/mitiw/report") return send(200, await buildEvidenceReport());
-    return send(404, { error: "Not found", endpoints: ["/health", "/api/mitiw/reference", "/api/mitiw/benchmark", "/api/mitiw/pool", "/api/mitiw/trades", "/api/mitiw/liquidity-events", "/api/mitiw/report", "POST /mcp"] });
+    if (url.pathname === "/api/mitiw/size-check") return send(200, await getUnderOneUsdtIndicator(Number(url.searchParams.get("notionalUsd") ?? 1)));
+    return send(404, { error: "Not found", endpoints: ["/health", "/api/mitiw/reference", "/api/mitiw/pool", "/api/mitiw/trades", "/api/mitiw/liquidity-events", "/api/mitiw/report", "/api/mitiw/size-check?notionalUsd=1", "POST /mcp"] });
   } catch (e) {
     if (!res.headersSent) return send(502, { error: e instanceof Error ? e.message : "Upstream data unavailable", checkedAt: new Date().toISOString() });
     res.destroy(e instanceof Error ? e : undefined);

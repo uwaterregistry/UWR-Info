@@ -8,7 +8,8 @@ const expected = [
   "get_pool_snapshot",
   "get_recent_pool_trades",
   "get_pool_liquidity_events",
-  "build_mitiw_evidence_report"
+  "build_mitiw_evidence_report",
+  "check_under_1_usdt_size"
 ];
 const client = new Client({ name: "mitiw-service-smoke-test", version: "1.0.0" });
 const transport = new StreamableHTTPClientTransport(new URL(`${base}/mcp`));
@@ -18,7 +19,7 @@ try {
   const names = listed.tools.map((tool) => tool.name);
   for (const name of expected) {
     if (!names.includes(name)) throw new Error(`Missing MCP tool: ${name}`);
-    const result = await client.callTool({ name, arguments: name === "get_recent_pool_trades" ? { limit: 1 } : {} });
+    const result = await client.callTool({ name, arguments: name === "get_recent_pool_trades" ? { limit: 1 } : name === "check_under_1_usdt_size" ? { notionalUsd: 0.5 } : {} });
     if (result.isError) throw new Error(`MCP tool failed: ${name}: ${JSON.stringify(result.content)}`);
     process.stdout.write(`PASS MCP ${name}
 `);

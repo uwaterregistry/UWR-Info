@@ -24,6 +24,9 @@ export function createMcpServer() {
   server.tool("build_mitiw_evidence_report", "Build a timestamped report combining pool snapshot, trades and candidate liquidity events, with verification limitations.", {}, async () => ({
     content: [{ type: "text", text: JSON.stringify(await buildEvidenceReport(), null, 2) }]
   }));
+  server.tool("check_under_1_usdt_size", "Read-only hypothetical notional-size check and aggregate known-liquidity threshold status. Does not estimate slippage or execute/authorize transactions.", { notionalUsd: z.number().nonnegative().optional() }, async ({ notionalUsd }) => ({
+    content: [{ type: "text", text: JSON.stringify(await getUnderOneUsdtIndicator(notionalUsd ?? 1), null, 2) }]
+  }));
   return server;
 }
 
