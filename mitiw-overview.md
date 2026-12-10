@@ -1,5 +1,5 @@
 
-# MitiW Overview
+# MitiW Overview\n\n> For the expanded MitiW reference, see the [dedicated MitiW documentation section](mitiw/index.md), including tokenization, Polygon token identity, QuickSwap pool information and the stated liquidity policy.
 
 ## What is MitiW?
 
@@ -31,7 +31,7 @@ https://www.uwaterregistry.io/RouListing
 
 ## Tokenization
 
-Miti-X is associated with the tokenization of eligible water credits recorded within the UWR ecosystem, subject to the applicable process and documentation.
+Miti-X converts eligible RoUs into MitiW tokens, subject to the applicable UWR process, Miti-X documentation and registry records. This tokenization is not a UWR Xpress retirement event.
 
 Registry records and blockchain records serve different functions.
 
