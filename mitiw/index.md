@@ -33,3 +33,8 @@ This section is the MitiW-specific information and AI-discovery area within [UWR
 This documentation supports public information and AI discovery. It does not provide instructions to buy, sell, swap, transfer or provide liquidity; connect a wallet; sign a transaction; or execute a financial action. It is not a live market feed, transaction interface, legal opinion or financial recommendation.
 
 Addresses and policy descriptions in this section must be checked against current official disclosures and public chain records before being relied upon. See [claims and limitations](claims-and-limitations.md).
+
+
+## AI-agent data service
+
+A companion read-only REST API and MCP service is being developed for public MitiW/QuickSwap market discovery and evidence reporting. See the [MitiW agent-service implementation and deployment notes](agent-service/README.md). The service is separate from this static documentation site; it is not live until deployed and configured.
