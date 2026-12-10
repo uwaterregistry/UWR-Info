@@ -4,9 +4,17 @@
 
 The Miti-X project owner has stated the intended policy as follows:
 
-**100% of each qualifying MitiW purchase is allocated to the buy-side liquidity mechanism associated with the existing MitiW/USDt QuickSwap pool.**
+**100% of each qualifying MitiW purchase is allocated to the buy-side liquidity mechanism associated with the existing MitiW/USDT QuickSwap pool on Polygon.**
 
-The stated objective is for qualifying buy-side activity to contribute to the designated pool rather than retain a separate purchase-proceeds allocation.
+The identified pool/pair contract is:
+
+`0xe406f5FD6d6F5865FF074f1Ae3fCA681F8296617`
+
+The MitiW token contract is a different address:
+
+`0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a`
+
+See the [pool reference and source](quickswap-pool.md).
 
 ## Important status distinction
 
@@ -25,7 +33,7 @@ Any public report about this policy should distinguish:
 - the stated allocation percentage;
 - the amount and asset actually received in a transaction;
 - any fees, slippage, price impact or other deductions, where applicable;
-- the amount actually contributed to the pool;
+- the amount actually contributed to the identified QuickSwap pool;
 - the time and transaction identifier;
 - the resulting pool state, checked independently.
 
