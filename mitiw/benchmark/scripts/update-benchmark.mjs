@@ -42,7 +42,7 @@ function extractLatestVwap(csv) {
   const prepared = rows.map((row) => ({
     date: dateValue(pick(row, ["trade_date", "approval_date", "date", "observation_date", "period_end", "week_ending"])),
     vwap: number(pick(row, ["vwap_aud_per_ml", "volume_weighted_average_price_aud_per_ml", "volume_weighted_average_price", "vwap", "price_aud_per_ml", "price_per_ml"])),
-    volume: number(pick(row, ["volume_ml", "trade_volume_ml", "volume", "allocation_volume_ml"]))
+    volume: number(pick(row, ["volume_ml", "trade_volume_ml", "volume_trade_ml", "volume_of_trade_ml", "trade_volume", "volume", "allocation_volume_ml"]))
   })).filter((r) => r.date && Number.isFinite(r.vwap) && r.vwap > 0);
   if (!prepared.length) throw new Error("CSV must contain a dated, positive allocation-trade VWAP or per-trade price and volume columns");
   const latestDate = prepared.map((r) => r.date).sort().at(-1);
