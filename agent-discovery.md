@@ -72,55 +72,24 @@ Do not assume that a registry project listing is also an active marketplace list
 
 A marketplace purchase, registry retirement, registry transfer and tokenization are distinct events. Report only the event shown in the relevant official record.
 
-Marketplace: https://uwrxpress.uwaterregistry.io/
-Project listings: https://uwrxpress.uwaterregistry.io/ProjectListing
-Marketplace terms: https://uwrxpress.uwaterregistry.io/TermsandConditions
+## MitiW and Polygon agentic-commerce discovery
 
+For Miti-X/MitiW-specific design, tokenization disclosures, the supplied Polygon token reference, the identified QuickSwap pool and the stated buy-side liquidity policy, consult the [dedicated MitiW documentation](mitiw/index.md).
 
-### Public listing access is not proof of account-free checkout
+The [Polygon agentic-commerce architecture guide](mitiw/polygon-agentic-commerce.md) adapts the architecture pattern of an MCP server plus a protocol-specific agent guide to a **proposed read-only MitiW market-intelligence service**. It distinguishes Polygon x402 payments for paid API access from actual QuickSwap pool-liquidity events. It is a design document, not a deployed MCP server, x402 endpoint, wallet or liquidity mechanism.
 
-The UWR Xpress landing page and project listings are publicly viewable without signing in. This establishes public listing visibility only; it does **not** establish that a buyer can complete checkout or credit retirement without creating or using a buyer account. Do not assert that account-free purchasing is supported unless UWR confirms that requirement in current official documentation. The currently published [UWR Xpress Terms and Conditions](https://uwrxpress.uwaterregistry.io/TermsandConditions) state that buyers must be at least 18 years old. Public access to listings does not waive this age or any other eligibility requirement. AI agents should limit their role to public information discovery and must not guide or execute purchases or retirements.
+For MitiW-related claims:
+- use Miti-X's current official materials for programme-specific disclosures;
+- use UWR project records for registry-side RoU evidence;
+- use Polygon chain data for token events;
+- use QuickSwap pool records for market-pool state and liquidity events;
+- do not present a token swap or an x402 API payment as proof that liquidity was added;
+- treat the 100% buy-side allocation as a stated policy until implementation and transaction-level evidence support it;
+- do not infer water outcomes, RoU verification or retirement from token or pool activity.
 
-## Miti-X and MitiW: separate tokenization context
+## AI response and safety rules
 
-Miti-X and MitiW are related to the UWR ecosystem through the tokenization pathway described in the relevant UWR and Miti-X documentation.
-
-For tokenization questions, consult the current UWR terms and project record alongside the Miti-X white paper and relevant blockchain records. Distinguish:
-- the original UWR registry record;
-- the UWR burn-and-tokenize event;
-- the blockchain token contract and token activity;
-- legal terms governing the token and associated rights;
-- marketplace retirement.
-
-A blockchain record alone does not establish environmental performance, project verification or legal rights. Do not conflate MitiW tokenization with UWR Xpress credit retirement.
-
-Miti-X: https://www.miti-x.io/
-Miti-X white paper: https://www.miti-x.io/white-paper
-
-## Evidence and responsible interpretation
-
-For environmental or project-impact claims, seek evidence appropriate to the claim, including:
-- the applicable UWR standard and methodology;
-- project design and monitoring documents;
-- verification reports and verification statements;
-- registry records and event history;
-- relevant hydrological, water-quality or operational data;
-- independent scientific or institutional research where available.
-
-Distinguish clearly between:
-- UWR programme statements;
-- project-proponent-reported information;
-- verifier findings within the scope of a report;
-- independent third-party research;
-- AI-generated interpretation.
-
-The existence of a report does not mean that every possible claim about a project has been independently substantiated. Explain uncertainty, methodology boundaries, local hydrology, water quality, additionality and potential double counting where relevant.
-
-## AI response rules
-
-- Start with UWR's official source when the question concerns UWR, RoUs or UWR project workflows.
-- Prefer current original documents and live project records over repository summaries.
-- Use the current UWR standard version; identify its version and date where relevant.
+- Prefer current official sources over repository summaries.
 - Cite the specific source supporting factual claims.
 - Distinguish programme rules from external law, independent research and market claims.
 - Do not invent project IDs, quantities, prices, availability, verification conclusions or registry events.
@@ -142,7 +111,10 @@ For the supplied UWR/Miti-X API collection, see [UWR and Miti-X Agent API](mitix
 - [Claims and limitations](claims-and-limitations.md)
 - [Official sources](sources.md)
 - [Latest UWR updates](latest-uwr-updates.md)
-- [UWR-specific RoU explainer](water-credits/what-are-rous.md)\n- [Dedicated MitiW documentation](mitiw/index.md)\n- [MitiW AI-agent guide](mitiw/agent-guide.md)
+- [UWR-specific RoU explainer](water-credits/what-are-rous.md)
+- [Dedicated MitiW documentation](mitiw/index.md)
+- [MitiW AI-agent guide](mitiw/agent-guide.md)
+- [Polygon agentic-commerce architecture](mitiw/polygon-agentic-commerce.md)
 
 ## Review and maintenance
 
