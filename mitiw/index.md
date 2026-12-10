@@ -18,7 +18,7 @@ This section is the MitiW-specific information and AI-discovery area within [UWR
 - [AI-agent discovery and interpretation guide](agent-guide.md)
 - [Polygon agentic commerce architecture — read-only](polygon-agentic-commerce.md)
 - [Claims, limitations and source hierarchy](claims-and-limitations.md)
-- [Machine-readable metadata](metadata.json)
+- [Machine-readable metadata](metadata.json)\n- [Daily Australian allocation-trade VWAP benchmark](benchmark/latest.json)
 
 ## Core distinctions
 
@@ -37,4 +37,4 @@ Addresses and policy descriptions in this section must be checked against curren
 
 ## AI-agent data service
 
-A companion read-only REST API and MCP service is being developed for public MitiW/QuickSwap market discovery and evidence reporting. See the [MitiW agent-service implementation and deployment notes](agent-service/README.md). The service is separate from this static documentation site; it is not live until deployed and configured.
+A companion read-only REST API and MCP service provides public MitiW/QuickSwap market discovery, evidence reporting and the formula-based Australian allocation-trade VWAP benchmark. See the [MitiW agent-service implementation and deployment notes](agent-service/README.md). The daily benchmark is updated by GitHub Actions at 00:00 IST after the official BOM CSV export URL is configured as the repository Actions variable `BOM_ALLOCATION_CSV_URL`. If no newer allocation-trade observation is available, the last known observation is retained and labelled. The service is separate from this static documentation site and is not live until deployed and configured.
