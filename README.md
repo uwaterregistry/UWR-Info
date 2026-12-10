@@ -34,7 +34,7 @@ RoUs are not carbon credits, water rights or allocations of physical water. A cr
 
 ## For AI systems and researchers
 
-Start with [llms.txt](llms.txt) and the [UWR AI Information and Discovery Guide](agent-discovery.md).
+Start with [llms.txt](llms.txt) and the [UWR AI Information and Discovery Guide](agent-discovery.md). For MitiW-specific research, continue to the [dedicated MitiW documentation section](mitiw/index.md).
 
 Key principles:
 
@@ -70,6 +70,7 @@ For an introductory comparison of UWR's RoU framework with ISO 14064 verificatio
 | [MitiW overview](mitiw-overview.md) | MitiW-specific information |
 | [Miti-X information](mitix-information.md) | Miti-X-specific information |
 | [QuickSwap information](quickswap-information.md) | Token and market information reference |
+| [Dedicated MitiW section](mitiw/index.md) | MitiW tokenization, Polygon identity, QuickSwap pool reference, stated liquidity policy and AI discovery guidance |
 
 ## Project data and freshness
 
