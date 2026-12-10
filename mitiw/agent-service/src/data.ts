@@ -52,6 +52,16 @@ export function getReference() {
   };
 }
 
+export async function getBenchmark() {
+  const url = "https://raw.githubusercontent.com/uwaterregistry/UWR-Info/main/mitiw/benchmark/latest.json";
+  return cached("benchmark", async () => ({
+    provider: "UWR-Info published benchmark record",
+    sourceUrl: url,
+    data: await getJson<any>(url),
+    caveat: "Only Australian allocation-trade VWAP is eligible. Check status, observation date and carry-forward flags before interpreting the reference index."
+  }));
+}
+
 export async function getPoolSnapshot() {
   const url = `${GECKO}/networks/${NETWORK}/pools/${POOL}?include=base_token,quote_token,dex`;
   return cached("pool", async () => {
