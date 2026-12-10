@@ -1,0 +1,5 @@
+{ "result": { "items": [
+  { "projectId": 9001, "projectName": "TEST ONLY Sample Rainwater Project A", "projectType": "Rainwater harvesting", "city": "Testville", "state": "Sampleland", "vintage": 2025, "availableRoUs": 1200, "price": 2.5, "currency": "USD" },
+  { "projectId": 9002, "projectName": "TEST ONLY Sample Recharge Project B", "projectType": "Groundwater recharge", "location": "Exampleton", "vintage": 2024, "availableRoUs": 40, "price": 3, "currency": "USD" },
+  { "projectId": 9003, "projectName": "TEST ONLY Project Without Price", "projectType": "Wastewater reuse", "location": "Nowhere", "vintage": 2025, "availableRoUs": 10 }
+] } }

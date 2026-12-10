@@ -1,0 +1,14 @@
+{
+  "name": "uwrxpress-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server: lets AI agents search and quote UWR Xpress water stewardship projects. Never purchases or retires; that happens at the UWR Xpress checkout.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "stdio": "node src/server.js --stdio",
+    "probe": "node src/probe.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" }
+}
