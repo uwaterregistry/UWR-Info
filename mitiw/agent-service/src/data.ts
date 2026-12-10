@@ -54,11 +54,11 @@ export function getReference() {
 }
 
 export async function getBenchmark() {
-  const url = "https://raw.githubusercontent.com/uwaterregistry/UWR-Info/main/mitiw/benchmark/latest.json";
+  const fileUrl = new URL("../../benchmark/latest.json", import.meta.url);
   return cached("benchmark", async () => ({
     provider: "UWR-Info published benchmark record",
-    sourceUrl: url,
-    data: await getJson<any>(url),
+    sourceUrl: "https://github.com/uwaterregistry/UWR-Info/blob/main/mitiw/benchmark/latest.json",
+    data: JSON.parse(await readFile(fileUrl, "utf8")) as any,
     caveat: "Only Australian allocation-trade VWAP is eligible. Check status, observation date and carry-forward flags before interpreting the reference index."
   }));
 }
@@ -162,7 +162,8 @@ export async function getLiquidityEvents(fromBlock?: number, toBlock?: number) {
 }
 
 export async function buildEvidenceReport() {
-  const [pool, trades, liquidityEvents] = await Promise.all([
+  const [benchmark, pool, trades, liquidityEvents] = await Promise.all([
+    getBenchmark(),
     getPoolSnapshot(),
     getRecentTrades(10),
     getLiquidityEvents()
@@ -174,6 +175,7 @@ export async function buildEvidenceReport() {
     pool,
     trades,
     liquidityEvents,
+    benchmark,
     conclusion: "The stated 100% buy-side allocation policy is not certified by this report. Verify each relevant purchase-to-liquidity flow using transaction-level evidence and the responsible contract/operator records."
   };
 }
