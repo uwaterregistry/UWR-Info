@@ -74,17 +74,18 @@ export async function getPoolSnapshot() {
 export async function getRecentTrades(limit = 10) {
   const n = Math.min(25, Math.max(1, Math.trunc(limit)));
   const url = `${GECKO}/networks/${NETWORK}/pools/${POOL}/trades`;
-  return cached("trades", async () => {
+  const allTrades = await cached("trades", async () => {
     const payload = await getJson<any>(url);
-    return {
-      provider: "GeckoTerminal public API v2",
-      checkedAt: new Date().toISOString(),
-      poolAddress: POOL,
-      trades: Array.isArray(payload?.data) ? payload.data.slice(0, n) : [],
-      sourceUrl: url,
-      caveat: "Trade records describe swaps. They do not prove that liquidity was added."
-    };
+    return Array.isArray(payload?.data) ? payload.data : [];
   });
+  return {
+    provider: "GeckoTerminal public API v2",
+    checkedAt: new Date().toISOString(),
+    poolAddress: POOL,
+    trades: allTrades.slice(0, n),
+    sourceUrl: url,
+    caveat: "Trade records describe swaps. They do not prove that liquidity was added."
+  };
 }
 
 const eventInterface = new Interface([
