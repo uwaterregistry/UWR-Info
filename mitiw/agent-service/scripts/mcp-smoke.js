@@ -3,7 +3,7 @@ import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/
 
 const base = process.env.MITIW_SERVICE_URL ?? "http://127.0.0.1:3000";
 const expected = [
-  "get_mitiw_reference",
+  "get_mitiw_reference",\n  "get_mitiw_benchmark",
   "get_pool_snapshot",
   "get_recent_pool_trades",
   "get_pool_liquidity_events",
