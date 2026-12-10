@@ -4,6 +4,7 @@
   "section_path": "/mitiw/",
   "official_project_website": "https://www.miti-x.io/",
   "white_paper": "https://www.miti-x.io/white-paper",
+  "technical_analysis": "https://www.miti-x.io/Audit.pdf",
   "registry": "https://www.uwaterregistry.io/",
   "rou_listing": "https://www.uwaterregistry.io/RouListing",
   "token": {
@@ -11,18 +12,21 @@
     "network": "Polygon",
     "chain_id": 137,
     "contract_address": "0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a",
-    "address_source_note": "Project-supplied reference; verify against current official disclosures and public chain records."
+    "source": "Miti-X Technical Security Analysis at the official Audit.pdf URL, as displayed in the supplied current screenshot."
   },
   "market_pool": {
-    "pair": "MitiW/USDt",
+    "pair": "MitiW/USDT",
     "network": "Polygon",
+    "protocol": "QuickSwap",
     "pool_address": "0xe406f5FD6d6F5865FF074f1Ae3fCA681F8296617",
-    "address_source_note": "Project-supplied reference; verify current pool identity and status independently."
+    "source": "GeckoTerminal indexed MitiW/USDT QuickSwap pool page, which displays the pool and MitiW token addresses separately.",
+    "pool_reference_url": "https://www.geckoterminal.com/polygon_pos/pools/0xe406f5fd6d6f5865ff074f1ae3fca681f8296617",
+    "data_status": "time_sensitive_third_party_index; refresh before using current market metrics"
   },
   "stated_buy_side_liquidity_policy": {
     "allocation_percent": 100,
     "status": "stated_intended_policy_not_independently_verified_as_implemented",
-    "description": "The project owner states that 100% of each qualifying MitiW purchase is allocated to the buy-side liquidity mechanism associated with the identified MitiW/USDt pool."
+    "description": "The project owner states that 100% of each qualifying MitiW purchase is allocated to the buy-side liquidity mechanism associated with the identified MitiW/USDT QuickSwap pool."
   },
   "agentic_commerce": {
     "network_context": "Polygon",
