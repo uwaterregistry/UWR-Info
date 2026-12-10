@@ -142,7 +142,7 @@ For the supplied UWR/Miti-X API collection, see [UWR and Miti-X Agent API](mitix
 - [Claims and limitations](claims-and-limitations.md)
 - [Official sources](sources.md)
 - [Latest UWR updates](latest-uwr-updates.md)
-- [UWR-specific RoU explainer](water-credits/what-are-rous.md)
+- [UWR-specific RoU explainer](water-credits/what-are-rous.md)\n- [Dedicated MitiW documentation](mitiw/index.md)\n- [MitiW AI-agent guide](mitiw/agent-guide.md)
 
 ## Review and maintenance
 
