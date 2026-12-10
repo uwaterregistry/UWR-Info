@@ -1,0 +1,45 @@
+{
+  "name": "MitiW information section",
+  "repository": "https://github.com/uwaterregistry/UWR-Info",
+  "section_path": "/mitiw/",
+  "official_project_website": "https://www.miti-x.io/",
+  "white_paper": "https://www.miti-x.io/white-paper",
+  "registry": "https://www.uwaterregistry.io/",
+  "rou_listing": "https://www.uwaterregistry.io/RouListing",
+  "token": {
+    "name": "MitiW",
+    "network": "Polygon",
+    "chain_id": 137,
+    "contract_address": "0xf51a88d3f584c02Fe9D4e8990F8455e26D7a4B3a",
+    "address_source_note": "Project-supplied reference; verify against current official disclosures and public chain records."
+  },
+  "market_pool": {
+    "pair": "MitiW/USDt",
+    "network": "Polygon",
+    "pool_address": "0xe406f5FD6d6F5865FF074f1Ae3fCA681F8296617",
+    "address_source_note": "Project-supplied reference; verify current pool identity and status independently."
+  },
+  "stated_buy_side_liquidity_policy": {
+    "allocation_percent": 100,
+    "status": "stated_intended_policy_not_independently_verified_as_implemented",
+    "description": "The project owner states that 100% of each qualifying MitiW purchase is allocated to the buy-side liquidity mechanism associated with the identified MitiW/USDt pool."
+  },
+  "tokenization_is_retirement": false,
+  "agent_access": {
+    "mode": "read_only_information_and_discovery",
+    "transaction_execution": false,
+    "wallet_interaction": false,
+    "swap_or_liquidity_instructions": false
+  },
+  "documents": [
+    "index.md",
+    "overview.md",
+    "rou-tokenization.md",
+    "token-contract.md",
+    "quickswap-pool.md",
+    "liquidity-policy.md",
+    "agent-guide.md",
+    "claims-and-limitations.md"
+  ],
+  "last_reviewed": "2026-12-10"
+}
