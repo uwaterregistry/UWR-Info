@@ -166,3 +166,88 @@ export async function buildEvidenceReport() {
     conclusion: "The stated 100% buy-side allocation policy is not certified by this report. Verify each relevant purchase-to-liquidity flow using transaction-level evidence and the responsible contract/operator records."
   };
 }
+
+
+const LIQUIDITY_HIDE_THRESHOLD_USD = 100_000;
+const MAX_SWAP_NOTIONAL_USD = 1;
+
+/**
+ * Read-only size/threshold indicator. DEX liquidity is aggregated from GeckoTerminal's
+ * Polygon token-pools index. An optional operator-maintained CEX feed can add
+ * centralized-venue liquidity using MITIW_CEX_LIQUIDITY_URL.
+ */
+export async function getUnderOneUsdtIndicator(notionalUsd = 1) {
+  const requested = Number(notionalUsd);
+  if (!Number.isFinite(requested) || requested < 0) {
+    throw new Error("notionalUsd must be a finite non-negative number.");
+  }
+
+  const dexUrl = `${GECKO}/networks/${NETWORK}/tokens/${TOKEN}/pools?page=1`;
+  const dex = await cached("aggregate-dex-liquidity", async () => {
+    const payload = await getJson<any>(dexUrl);
+    const pools = Array.isArray(payload?.data) ? payload.data : [];
+    const entries = pools.map((item: any) => ({
+      poolAddress: item?.attributes?.address ?? item?.id ?? null,
+      dex: item?.relationships?.dex?.data?.id ?? null,
+      liquidityUsd: Number(item?.attributes?.reserve_in_usd ?? 0)
+    })).filter((item: any) => Number.isFinite(item.liquidityUsd) && item.liquidityUsd >= 0);
+    return {
+      pools: entries,
+      totalLiquidityUsd: entries.reduce((sum: number, item: any) => sum + item.liquidityUsd, 0),
+      sourceUrl: dexUrl,
+      provider: "GeckoTerminal public API v2",
+      checkedAt: new Date().toISOString()
+    };
+  });
+
+  let cex: { configured: boolean; venues: any[]; totalLiquidityUsd: number; source: string | null } = {
+    configured: false, venues: [], totalLiquidityUsd: 0, source: null
+  };
+  const cexUrl = process.env.MITIW_CEX_LIQUIDITY_URL;
+  if (cexUrl) {
+    const feed = await cached("cex-liquidity", async () => getJson<any>(cexUrl));
+    const venues = Array.isArray(feed?.venues) ? feed.venues : [];
+    const normalized = venues.map((v: any) => ({
+      venue: String(v?.venue ?? "unspecified"),
+      liquidityUsd: Number(v?.liquidityUsd),
+      checkedAt: v?.checkedAt ?? null,
+      sourceUrl: v?.sourceUrl ?? null
+    })).filter((v: any) => Number.isFinite(v.liquidityUsd) && v.liquidityUsd >= 0 && v.sourceUrl);
+    cex = {
+      configured: true,
+      venues: normalized,
+      totalLiquidityUsd: normalized.reduce((sum: number, v: any) => sum + v.liquidityUsd, 0),
+      source: "Operator-configured CEX liquidity feed"
+    };
+  }
+
+  const aggregateKnownLiquidityUsd = dex.totalLiquidityUsd + cex.totalLiquidityUsd;
+  const thresholdReached = aggregateKnownLiquidityUsd >= LIQUIDITY_HIDE_THRESHOLD_USD;
+  const withinSizeCap = requested <= MAX_SWAP_NOTIONAL_USD;
+  return {
+    indicator: {
+      name: "under-1-USDT transaction size check",
+      visible: !thresholdReached,
+      status: thresholdReached ? "hidden_threshold_reached" : (cex.configured ? "active" : "active_provisional_coverage"),
+      thresholdUsd: LIQUIDITY_HIDE_THRESHOLD_USD,
+      maxNotionalUsd: MAX_SWAP_NOTIONAL_USD,
+      requestedNotionalUsd: requested,
+      withinSizeCap,
+      estimate: withinSizeCap
+        ? "The hypothetical notional is at or below the configured 1-USDT size cap."
+        : "The hypothetical notional exceeds the configured 1-USDT size cap.",
+      authorization: "This is an informational size check only; it does not approve, sign, route, or execute a transaction.",
+      slippage: "Not estimated. A notional cap does not establish price impact, slippage, available executable depth, or transaction success."
+    },
+    aggregateLiquidity: {
+      knownLiquidityUsd: aggregateKnownLiquidityUsd,
+      thresholdReached,
+      dex,
+      cex,
+      coverage: cex.configured
+        ? "DEX pools indexed by GeckoTerminal plus the operator-configured CEX feed. Confirm venue coverage and feed methodology."
+        : "DEX-only partial coverage. No CEX feed is configured, so aggregate cross-venue liquidity is not fully established."
+    },
+    checkedAt: new Date().toISOString()
+  };
+}
