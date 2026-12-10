@@ -71,6 +71,7 @@ For an introductory comparison of UWR's RoU framework with ISO 14064 verificatio
 | [Miti-X information](mitix-information.md) | Miti-X-specific information |
 | [QuickSwap information](quickswap-information.md) | Token and market information reference |
 | [Dedicated MitiW section](mitiw/index.md) | MitiW tokenization, Polygon identity, QuickSwap pool reference, stated liquidity policy and AI discovery guidance |
+| [MitiW Polygon agentic-commerce architecture](mitiw/polygon-agentic-commerce.md) | Proposed read-only MCP and x402 data-service architecture; no wallet or liquidity execution |
 
 ## Project data and freshness
 
