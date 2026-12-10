@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "agentic-commerce/uwrxpress-ai-gateway/public/**"
+      - "mitiw/**"
       - ".github/workflows/deploy-uwrxpress-gateway.yml"
   workflow_dispatch:
 
@@ -30,10 +31,61 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload gateway site
+      - name: Assemble published site
+        run: |
+          set -euo pipefail
+          mkdir -p _site/mitiw
+          cp -a agentic-commerce/uwrxpress-ai-gateway/public/. _site/
+          cp -a mitiw/. _site/mitiw/
+          cat > _site/mitiw/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <meta name="description" content="MitiW documentation: UWR RoU tokenization relationship, Polygon token identity, QuickSwap pool reference and AI-agent guidance.">
+            <title>MitiW | UWR-Info</title>
+            <style>
+              :root{font-family:Inter,system-ui,sans-serif;color:#16343a;background:#f3f8f8}
+              *{box-sizing:border-box}body{margin:0}header{background:#073b46;color:white;padding:22px max(24px,calc((100vw - 920px)/2))}
+              header small{color:#a9dfe1;letter-spacing:.12em;text-transform:uppercase}main{max-width:920px;margin:auto;padding:38px 24px 64px}
+              .hero{background:linear-gradient(135deg,#0b5360,#0b7780);color:white;border-radius:18px;padding:30px}
+              h1{font-size:clamp(2rem,5vw,3rem);margin:0 0 12px}.hero p{line-height:1.6;color:#e0f2f1;max-width:700px}
+              .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:22px 0}
+              .card{background:white;border:1px solid #d9e7e7;border-radius:13px;padding:18px}.card h2{font-size:1.05rem;margin:0 0 8px}
+              a{color:#076b76}.card p{color:#536c70;line-height:1.5;margin:0 0 10px}
+              .notice{background:#fff8e8;border-left:4px solid #c99232;padding:14px;border-radius:6px;line-height:1.55}
+              footer{text-align:center;color:#63777a;padding:24px;font-size:.9rem}
+            </style>
+          </head>
+          <body>
+            <header><small>Universal Water Registry · Knowledge section</small><div style="font-size:1.2rem;font-weight:750;margin-top:6px">MitiW documentation</div></header>
+            <main>
+              <section class="hero">
+                <h1>MitiW | Miti-X tokenization information</h1>
+                <p>Reference documentation describing the relationship between eligible UWR Rainwater Offset Units (RoUs), Miti-X tokenization, the MitiW token and the identified QuickSwap MitiW/USDt pool.</p>
+                <p><a href="https://www.miti-x.io/" style="color:white">Miti-X website</a> · <a href="https://www.miti-x.io/white-paper" style="color:white">White paper</a> · <a href="https://www.uwaterregistry.io/RouListing" style="color:white">UWR RoU listings</a></p>
+              </section>
+              <section class="grid">
+                <article class="card"><h2>Overview</h2><p>Introduction to MitiW and its place in the UWR/Miti-X ecosystem.</p><a href="overview.md">Read overview →</a></article>
+                <article class="card"><h2>RoU tokenization</h2><p>How eligible registry units relate to the MitiW tokenization process.</p><a href="rou-tokenization.md">Read tokenization note →</a></article>
+                <article class="card"><h2>Token identity</h2><p>Polygon network and published token-contract reference.</p><a href="token-contract.md">Read token reference →</a></article>
+                <article class="card"><h2>QuickSwap pool</h2><p>Reference information for the MitiW/USDt pool.</p><a href="quickswap-pool.md">Read pool reference →</a></article>
+                <article class="card"><h2>Liquidity policy</h2><p>Documented description of the stated buy-side allocation policy.</p><a href="liquidity-policy.md">Read policy →</a></article>
+                <article class="card"><h2>AI-agent guide</h2><p>How automated readers should interpret and cite this information.</p><a href="agent-guide.md">Read agent guide →</a></article>
+                <article class="card"><h2>Claims and limitations</h2><p>Source hierarchy, scope boundaries and claims that require verification.</p><a href="claims-and-limitations.md">Read limitations →</a></article>
+                <article class="card"><h2>Machine-readable metadata</h2><p>Structured metadata for discovery and reference.</p><a href="metadata.json">Open metadata JSON →</a></article>
+              </section>
+              <p class="notice"><strong>Important:</strong> This is an informational, read-only documentation page. It is not a wallet, exchange, transaction, purchase, tokenization or liquidity-provision interface. Pool activity is market information and does not by itself verify water outcomes. Do not treat tokenization as UWR Xpress retirement.</p>
+            </main>
+            <footer><a href="../">UWR Xpress AI Gateway</a> · <a href="https://github.com/uwaterregistry/UWR-Info/tree/main/mitiw">Documentation source on GitHub</a></footer>
+          </body>
+          </html>
+          HTML
+      - name: Upload combined site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: agentic-commerce/uwrxpress-ai-gateway/public
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
