@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { connectMcpHttp } from "./mcp.js";
-import { buildEvidenceReport, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference } from "./data.js";
+import { buildEvidenceReport, getBenchmark, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference } from "./data.js";
 
 const port = Number(process.env.PORT ?? 3000);
 const server = createServer(async (req, res) => {
@@ -38,6 +38,7 @@ const server = createServer(async (req, res) => {
     if (req.method !== "GET") return send(405, { error: "Read-only REST service: GET only." });
     if (url.pathname === "/health") return send(200, { ok: true, service: "mitiw-readonly-agent-service", mcp: "/mcp", checkedAt: new Date().toISOString() });
     if (url.pathname === "/api/mitiw/reference") return send(200, getReference());
+    if (url.pathname === "/api/mitiw/benchmark") return send(200, await getBenchmark());
     if (url.pathname === "/api/mitiw/pool") return send(200, await getPoolSnapshot());
     if (url.pathname === "/api/mitiw/trades") return send(200, await getRecentTrades(Number(url.searchParams.get("limit") ?? 10)));
     if (url.pathname === "/api/mitiw/liquidity-events") {
@@ -46,10 +47,11 @@ const server = createServer(async (req, res) => {
       return send(200, await getLiquidityEvents(from, to));
     }
     if (url.pathname === "/api/mitiw/report") return send(200, await buildEvidenceReport());
-    return send(404, { error: "Not found", endpoints: ["/health", "/api/mitiw/reference", "/api/mitiw/pool", "/api/mitiw/trades", "/api/mitiw/liquidity-events", "/api/mitiw/report", "POST /mcp"] });
+    return send(404, { error: "Not found", endpoints: ["/health", "/api/mitiw/reference", "/api/mitiw/benchmark", "/api/mitiw/pool", "/api/mitiw/trades", "/api/mitiw/liquidity-events", "/api/mitiw/report", "POST /mcp"] });
   } catch (e) {
     if (!res.headersSent) return send(502, { error: e instanceof Error ? e.message : "Upstream data unavailable", checkedAt: new Date().toISOString() });
     res.destroy(e instanceof Error ? e : undefined);
   }
 });
-server.listen(port, "0.0.0.0", () => process.stdout.write(`MitiW REST + Streamable HTTP MCP service listening on ${port}\n`));
+server.listen(port, "0.0.0.0", () => process.stdout.write(`MitiW REST + Streamable HTTP MCP service listening on ${port}
+`));

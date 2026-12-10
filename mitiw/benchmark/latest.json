@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "benchmark": "BOM Australian water allocation-trade VWAP",
+  "series": "allocation_trade_vwap",
+  "geography": "Australia",
+  "units": {
+    "australianPrice": "AUD/ML",
+    "convertedPrice": "USD/kL",
+    "globalComponent": "USD/kL",
+    "referencePrice": "USD/kL"
+  },
+  "formula": {
+    "index": "(0.75 * latest Australian allocation-trade VWAP converted to USD/kL) + (0.25 * 0.58)",
+    "referencePrice": "index * 0.2",
+    "rounding": "floor to four decimal places"
+  },
+  "constants": {
+    "australianWeight": 0.75,
+    "globalWeight": 0.25,
+    "globalComponentUsdPerKl": 0.58,
+    "referenceMultiplier": 0.2
+  },
+  "status": "awaiting_official_feed",
+  "lastKnownObservation": null,
+  "fx": null,
+  "calculation": null,
+  "checkedAt": null,
+  "sourceUrl": "https://www.bom.gov.au/water/market/index.shtml",
+  "notes": [
+    "Only Australian water allocation-trade VWAP is eligible; entitlement-trade VWAP is excluded.",
+    "No value is inferred or substituted when a new observation is unavailable.",
+    "Configure the official BOM allocation-trade CSV export URL as the GitHub Actions variable BOM_ALLOCATION_CSV_URL.",
+    "An initial index will not be published until a valid allocation-trade observation and AUD/USD rate are available."
+  ]
+}
