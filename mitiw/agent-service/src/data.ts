@@ -1,4 +1,5 @@
 import { Interface, id, JsonRpcProvider } from "ethers";
+import { readFile } from "node:fs/promises";
 
 export const NETWORK = "polygon_pos";
 export const CHAIN_ID = 137;
