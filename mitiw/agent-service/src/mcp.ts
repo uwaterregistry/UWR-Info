@@ -2,14 +2,14 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
-import { buildEvidenceReport, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference } from "./data.js";
+import { buildEvidenceReport, getBenchmark, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference } from "./data.js";
 
 export function createMcpServer() {
   const server = new McpServer({ name: "uwr-mitiw-readonly", version: "1.1.0" });
   server.tool("get_mitiw_reference", "Return MitiW Polygon token and QuickSwap pool identifiers, official sources and policy caveats. Informational only.", {}, async () => ({
     content: [{ type: "text", text: JSON.stringify(getReference(), null, 2) }]
   }));
-  server.tool("get_pool_snapshot", "Retrieve timestamped public market data for the MitiW/USDT QuickSwap pool. Does not execute trades.", {}, async () => ({
+  server.tool("get_mitiw_benchmark", "Return the published Australian allocation-trade VWAP benchmark, calculation, observation date and carry-forward status. Informational only.", {}, async () => ({\n    content: [{ type: "text", text: JSON.stringify(await getBenchmark(), null, 2) }]\n  }));\n  server.tool("get_pool_snapshot", "Retrieve timestamped public market data for the MitiW/USDT QuickSwap pool. Does not execute trades.", {}, async () => ({
     content: [{ type: "text", text: JSON.stringify(await getPoolSnapshot(), null, 2) }]
   }));
   server.tool("get_recent_pool_trades", "Retrieve recent indexed pool trades. A trade is not evidence of a liquidity deposit.", { limit: z.number().int().min(1).max(25).optional() }, async ({ limit }) => ({
