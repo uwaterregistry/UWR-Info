@@ -39,7 +39,7 @@ jobs:
           exit 1
       - name: Test REST endpoints
         run: |
-          for path in /health /api/mitiw/reference /api/mitiw/pool /api/mitiw/trades?limit=1 /api/mitiw/liquidity-events /api/mitiw/report; do
+          for path in /health /api/mitiw/reference /api/mitiw/benchmark /api/mitiw/pool /api/mitiw/trades?limit=1 /api/mitiw/liquidity-events /api/mitiw/report; do
             echo "Testing $path"
             curl --fail --silent --show-error "http://127.0.0.1:3000$path" > /tmp/response.json
             node -e "JSON.parse(require('fs').readFileSync('/tmp/response.json','utf8'))"
