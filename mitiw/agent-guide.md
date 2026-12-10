@@ -53,3 +53,8 @@ For a proposed Polygon agentic-commerce design, use the [Polygon agentic commerc
 - [Buy-side liquidity policy](liquidity-policy.md)
 - [Polygon agentic commerce architecture](polygon-agentic-commerce.md)
 - [Claims and limitations](claims-and-limitations.md)
+
+
+## Read-only agent service
+
+The companion REST/MCP service implementation and deployment instructions are in [agent-service](agent-service/README.md). It exposes public pool snapshots, recent trades and candidate liquidity events. The service is not live until separately deployed and configured. It does not connect wallets or execute transactions.
