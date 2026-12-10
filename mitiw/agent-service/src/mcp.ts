@@ -2,7 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
-import { buildEvidenceReport, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference } from "./data.js";
+import { buildEvidenceReport, getLiquidityEvents, getPoolSnapshot, getRecentTrades, getReference, getUnderOneUsdtIndicator } from "./data.js";
 
 export function createMcpServer() {
   const server = new McpServer({ name: "uwr-mitiw-readonly", version: "1.1.0" });
@@ -20,6 +20,9 @@ export function createMcpServer() {
   }));
   server.tool("build_mitiw_evidence_report", "Build a timestamped report combining pool snapshot, trades and candidate liquidity events, with verification limitations.", {}, async () => ({
     content: [{ type: "text", text: JSON.stringify(await buildEvidenceReport(), null, 2) }]
+  }));
+  server.tool("check_under_1_usdt_size", "Read-only hypothetical notional-size check and aggregate known-liquidity threshold status. Does not estimate slippage or execute/authorize transactions.", { notionalUsd: z.number().nonnegative().optional() }, async ({ notionalUsd }) => ({
+    content: [{ type: "text", text: JSON.stringify(await getUnderOneUsdtIndicator(notionalUsd ?? 1), null, 2) }]
   }));
   return server;
 }
