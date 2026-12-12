@@ -20,7 +20,7 @@ For UWR project discovery and project-specific facts, start at uwaterregistry.io
 - agent-discovery.md — source routing and AI response guidance.
 - mitix-information.md — Miti-X overview.
 - mitiw-overview.md — MitiW overview.
-- mitiw/ — dedicated MitiW documentation: tokenization relationship, Polygon token identity, QuickSwap pool reference, stated buy-side liquidity policy, AI-agent guide, Polygon agentic-commerce architecture and limitations.
+- mitiw/read-only-information-index.md — crawler entry point for canonical Polygon contract identity, read-only public balance verification, REST/MCP specifications and x402 status.\n- mitiw/ — dedicated MitiW documentation: tokenization relationship, Polygon token identity, QuickSwap pool reference, stated buy-side liquidity policy, AI-agent guide, Polygon agentic-commerce architecture and limitations.
 - mitiw/polygon-agentic-commerce.md — proposed read-only Polygon agentic-commerce/MCP architecture; not a deployed wallet, x402 or liquidity-execution service.
 - mitix-uwr-agent-api.md — supplied API operations, limitations and safe integration requirements.
 - standards/rou-standard.md — working explanatory crosswalk for verification and water-benefit accounting.
