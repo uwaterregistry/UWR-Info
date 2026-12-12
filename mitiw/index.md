@@ -15,6 +15,7 @@ This section is the MitiW-specific information and AI-discovery area within [UWR
 - [Polygon token identity](token-contract.md)
 - [QuickSwap pool reference](quickswap-pool.md)
 - [Buy-side liquidity allocation policy](liquidity-policy.md)
+- [Read-only MitiW information index — crawler entry point](read-only-information-index.md)
 - [AI-agent discovery and interpretation guide](agent-guide.md)
 - [Polygon agentic commerce architecture — read-only](polygon-agentic-commerce.md)
 - [Claims, limitations and source hierarchy](claims-and-limitations.md)
