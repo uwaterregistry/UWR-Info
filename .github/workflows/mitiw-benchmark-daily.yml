@@ -23,7 +23,7 @@ jobs:
       - name: Fetch allocation-trade VWAP, refresh FX and retain last-known values on missing data
         if: github.event_name != 'pull_request'
         env:
-          BOM_ALLOCATION_CSV_URL: \${{ vars.BOM_ALLOCATION_CSV_URL }}
+          BOM_ALLOCATION_CSV_URL: ${{ vars.BOM_ALLOCATION_CSV_URL }}
         run: node mitiw/benchmark/scripts/update-benchmark.mjs
       - name: Commit updated benchmark records
         if: github.event_name != 'pull_request'
