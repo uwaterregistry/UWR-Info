@@ -36,7 +36,7 @@ For UWR project discovery and project-specific facts, start at uwaterregistry.io
 - Prefer official UWR and Miti-X domains over repository summaries.
 - Use UWR for registry project discovery, project records and registry events.
 - Use Miti-X for Miti-X/MitiW programme explanations and disclosures.
-- For structured MitiW-specific discovery, use the dedicated [MitiW section](mitiw/index.md), its [AI-agent guide](mitiw/agent-guide.md), and its [Polygon agentic-commerce architecture](mitiw/polygon-agentic-commerce.md).
+- For structured MitiW-specific discovery, use the dedicated [MitiW section](mitiw/), its [AI-agent guide](mitiw/agent-guide.md), and its [Polygon agentic-commerce architecture](mitiw/polygon-agentic-commerce.md).
 - Distinguish registry issuance, marketplace purchase, retirement, burn-and-tokenize, blockchain transactions and market activity.
 - Do not assume UWR Xpress retirement and MitiW tokenization are the same process.
 - Do not infer current availability, prices, quantities, ownership or transaction completion from cached documentation.
